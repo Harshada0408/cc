@@ -1,0 +1,442 @@
+# AI Lab Viva Questions Master Sheet
+
+## Added: Complete Viva Questions with Answers + Time Complexity
+
+---
+
+# 1. BFS & DFS (Graph Traversal)
+
+## Important Questions
+
+### 1. What is a graph?
+
+A graph is a non-linear data structure consisting of vertices (nodes) and edges (connections).
+
+### 2. What is graph traversal?
+
+Graph traversal means visiting every node in a graph systematically.
+
+### 3. What is BFS?
+
+Breadth First Search explores nodes level-by-level.
+
+### 4. What is DFS?
+
+Depth First Search explores deeply before backtracking.
+
+### 5. Which data structure is used in BFS?
+
+Queue.
+
+### 6. Which data structure is used in DFS?
+
+Stack or recursion.
+
+### 7. What is queue?
+
+FIFO (First In First Out).
+
+### 8. What is stack?
+
+LIFO (Last In First Out).
+
+### 9. Why visited array used?
+
+To avoid revisiting nodes.
+
+### 10. BFS time complexity?
+
+O(V + E)
+
+### 11. DFS time complexity?
+
+O(V + E)
+
+### 12. What is adjacency list?
+
+Graph storage where each vertex stores neighbors.
+
+### 13. Difference between BFS and DFS?
+
+BFS = level-wise.
+DFS = depth-wise.
+
+### 14. Which gives shortest path?
+
+BFS in unweighted graph.
+
+### 15. Applications of BFS?
+
+Shortest path, GPS, network broadcasting.
+
+### 16. Applications of DFS?
+
+Maze solving, cycle detection, backtracking.
+
+---
+
+# 2. A* Algorithm
+
+## Important Questions
+
+### 1. What is A* algorithm?
+
+A heuristic search algorithm for shortest path.
+
+### 2. Formula of A*?
+
+f(n) = g(n) + h(n)
+
+### 3. Meaning of g(n)?
+
+Actual cost from start node.
+
+### 4. Meaning of h(n)?
+
+Estimated cost to goal.
+
+### 5. Meaning of f(n)?
+
+Total estimated cost.
+
+### 6. What is heuristic?
+
+Estimated distance to goal.
+
+### 7. Which heuristic used?
+
+Manhattan Distance.
+
+### 8. Manhattan distance formula?
+
+h(x,y)=|x1−x2|+|y1−y2|
+
+### 9. Why A* faster than BFS?
+
+Uses heuristic guidance.
+
+### 10. What data structure used?
+
+Priority Queue.
+
+### 11. What is open list?
+
+Nodes to explore.
+
+### 12. What is closed list?
+
+Visited nodes.
+
+### 13. Time complexity?
+
+Depends on heuristic; commonly O(E).
+
+### 14. Applications?
+
+Games, robotics, GPS.
+
+### 15. Difference between A* and Dijkstra?
+
+A* uses heuristic.
+Dijkstra does not.
+
+---
+
+# 3. Prim’s Algorithm
+
+## Important Questions
+
+### 1. What is Prim’s algorithm?
+
+Used to find Minimum Spanning Tree.
+
+### 2. What is MST?
+
+Minimum Spanning Tree connects all nodes with minimum cost.
+
+### 3. Conditions of MST?
+
+* Connect all nodes
+* No cycles
+* Minimum weight
+
+### 4. Which data structure used?
+
+Priority Queue.
+
+### 5. Prim’s complexity?
+
+O(E log V)
+
+### 6. What is spanning tree?
+
+Tree connecting all vertices.
+
+### 7. Difference between Prim and Kruskal?
+
+Prim = node based.
+Kruskal = edge based.
+
+### 8. Why avoid cycles?
+
+Cycle increases cost.
+
+### 9. Why priority queue?
+
+To get smallest edge.
+
+### 10. Prim’s approach?
+
+Greedy approach.
+
+### 11. Greedy algorithm meaning?
+
+Chooses best local option.
+
+### 12. Real applications?
+
+Cable network, road design, networking.
+
+---
+
+# 4. N-Queens Problem
+
+## Important Questions
+
+### 1. What is N-Queens?
+
+Place N queens so they don’t attack each other.
+
+### 2. Constraints?
+
+* One queen per row
+* One queen per column
+* No diagonal attack
+
+### 3. Why AI problem?
+
+Constraint Satisfaction Problem.
+
+### 4. Which algorithm used?
+
+Backtracking + Branch and Bound.
+
+### 5. What is backtracking?
+
+Undo wrong decision.
+
+### 6. What is Branch and Bound?
+
+Prunes impossible branches.
+
+### 7. Time complexity?
+
+O(N!)
+
+### 8. What is pruning?
+
+Skipping impossible branches.
+
+### 9. Why recursion used?
+
+Row-by-row solving.
+
+### 10. Main diagonal formula?
+
+row + col
+
+### 11. Anti-diagonal formula?
+
+row - col + n - 1
+
+### 12. What is bitmask?
+
+Fast binary checking.
+
+### 13. Why branch and bound faster?
+
+Reduces search space.
+
+### 14. Constraint satisfaction meaning?
+
+Must satisfy all rules.
+
+---
+
+# 5. RAG System / AI Chatbot
+
+## Important Questions
+
+### 1. What is RAG?
+
+Retrieval Augmented Generation.
+
+### 2. Full form?
+
+Retrieval Augmented Generation.
+
+### 3. What does RAG do?
+
+Retrieves data before generating answer.
+
+### 4. Why RAG?
+
+Improves factual accuracy.
+
+### 5. What is chunking?
+
+Splitting document into pieces.
+
+### 6. Why chunking?
+
+Better retrieval.
+
+### 7. What is embedding?
+
+Numerical representation of text.
+
+### 8. What is vector database?
+
+Stores embeddings.
+
+### 9. What is retrieval?
+
+Searching relevant chunks.
+
+### 10. Why not normal chatbot?
+
+RAG reduces hallucination.
+
+### 11. RAG pipeline?
+
+Document → Chunk → Embed → Store → Retrieve → Answer.
+
+### 12. What is grounded answer?
+
+Answer based on documents.
+
+### 13. What is similarity search?
+
+Finding closest matching vectors.
+
+### 14. Examples of vector DB?
+
+ChromaDB, FAISS.
+
+### 15. Why embeddings used?
+
+Semantic search.
+
+---
+
+# 6. Expert System (Hospital Diagnosis)
+
+## Important Questions
+
+### 1. What is Expert System?
+
+AI system that mimics expert decision making.
+
+### 2. Components?
+
+* Knowledge Base
+* Inference Engine
+* User Interface
+
+### 3. What is knowledge base?
+
+Collection of rules.
+
+### 4. What is inference engine?
+
+Applies rules.
+
+### 5. What is forward chaining?
+
+Fact → conclusion.
+
+### 6. What is backward chaining?
+
+Goal → fact.
+
+### 7. What is rule-based system?
+
+Uses IF-THEN rules.
+
+### 8. Example rule?
+
+IF fever AND cough THEN Flu.
+
+### 9. What is confidence score?
+
+Match percentage.
+
+### 10. Confidence formula?
+
+Matched symptoms / total symptoms.
+
+### 11. Why expert system useful?
+
+Fast diagnosis.
+
+### 12. Is expert system learning?
+
+No.
+
+### 13. Why AI?
+
+Mimics human reasoning.
+
+### 14. Real applications?
+
+Medical diagnosis, troubleshooting.
+
+### 15. Difference between ML and Expert System?
+
+ML learns.
+Expert system uses rules.
+
+---
+
+# Super Important Universal Viva Questions
+
+### 1. What is AI?
+
+Artificial Intelligence is simulation of human intelligence.
+
+### 2. What is heuristic?
+
+Estimated solution guidance.
+
+### 3. What is search problem?
+
+Finding path/solution among possibilities.
+
+### 4. What is state space?
+
+All possible states.
+
+### 5. What is optimization?
+
+Finding best solution.
+
+### 6. What is CSP?
+
+Constraint Satisfaction Problem.
+
+### 7. What is recursion?
+
+Function calling itself.
+
+### 8. What is pruning?
+
+Removing useless branches.
+
+### 9. Difference between informed and uninformed search?
+
+Informed uses heuristic.
+Uninformed does not.
+
+### 10. What is greedy approach?
+
+Choose best immediate option.
