@@ -1,0 +1,633 @@
+Unit III — Virtualization in Cloud Computing Viva Questions & Answers
+
+This is one of the MOST IMPORTANT units in Cloud Computing.
+
+Externals LOVE asking:
+
+virtualization
+hypervisors
+VM creation
+cloud infrastructure
+CPU virtualization
+security isolation
+virtualization vs containers
+virtualization in AWS/GCP
+
+This unit is the FOUNDATION of cloud computing.
+
+1. What is Virtualization?
+
+VERY IMPORTANT FIRST QUESTION.
+
+Definition
+
+Virtualization is the technology of creating virtual versions of:
+
+servers
+operating systems
+storage
+networks
+CPUs
+
+using software instead of dedicated physical hardware.
+
+Simple Explanation
+
+One physical computer behaves like many independent computers.
+
+Real Example
+
+A single physical server runs:
+
+Ubuntu VM
+Windows VM
+Database VM
+
+simultaneously.
+
+Deep Viva Answer
+
+Virtualization abstracts physical hardware and allocates virtual resources dynamically to improve:
+
+utilization
+scalability
+isolation
+flexibility
+2. Why is Virtualization Important in Cloud Computing?
+Answer
+
+Cloud computing depends heavily on virtualization because it allows:
+
+resource sharing
+scalability
+isolation
+dynamic allocation
+multi-tenancy
+
+Without virtualization, cloud computing would become:
+
+expensive
+inefficient
+difficult to scale
+Deep Question
+Can cloud computing exist without virtualization?
+Answer
+
+Partially yes, but modern cloud computing heavily relies on virtualization for:
+
+elasticity
+resource pooling
+VM provisioning
+isolation
+
+Some cloud-native systems use containers directly.
+
+3. Adopting Virtualization
+Meaning
+
+Organizations implement virtualization to improve infrastructure efficiency.
+
+Reasons for Adoption
+Reduce hardware cost
+Better resource utilization
+Server consolidation
+Easier backup
+Faster deployment
+Disaster recovery
+Real Example
+
+Instead of 20 physical servers:
+company uses 2 powerful servers running 20 VMs.
+
+Deep Question
+What is server consolidation?
+
+Combining workloads from multiple physical servers into fewer physical machines using virtualization.
+
+4. Types of Virtualization
+
+VERY IMPORTANT.
+
+a) Hardware Virtualization
+
+Virtual machines created on physical hardware.
+
+Example
+
+VMware, VirtualBox.
+
+b) Operating System Virtualization
+
+Multiple isolated user spaces on same OS kernel.
+
+Example
+
+Docker containers.
+
+c) Storage Virtualization
+
+Combining multiple storage devices into one logical storage unit.
+
+d) Network Virtualization
+
+Creating virtual networks independent of physical hardware.
+
+Example
+
+VLANs, SDN.
+
+e) Desktop Virtualization
+
+Desktop environment hosted remotely.
+
+Example
+
+Virtual Desktop Infrastructure (VDI).
+
+f) Application Virtualization
+
+Applications run in isolated environments.
+
+Example
+
+Java Virtual Machine.
+
+Deep Viva Table
+Virtualization Type	What is Virtualized
+Hardware	Entire machine
+OS	Operating system layer
+Storage	Storage devices
+Network	Networking resources
+Desktop	User desktops
+Application	Software environments
+5. What is a Virtual Machine (VM)?
+Definition
+
+A software-based computer system behaving like a physical computer.
+
+VM Includes
+Virtual CPU
+Virtual RAM
+Virtual Disk
+Virtual Network
+Real Example
+
+AWS EC2 instance.
+
+Deep Question
+Why are VMs isolated?
+
+Because hypervisor separates resources between virtual machines.
+
+6. Hypervisor
+
+EXTREMELY IMPORTANT.
+
+Definition
+
+Software that creates and manages virtual machines.
+
+Functions
+Resource allocation
+VM isolation
+Scheduling
+Memory management
+Types of Hypervisors
+Type 1 Hypervisor (Bare Metal)
+
+Runs directly on hardware.
+
+Examples
+VMware ESXi
+Xen
+Hyper-V
+Advantages
+Faster
+More secure
+Better performance
+Type 2 Hypervisor
+
+Runs on host operating system.
+
+Examples
+VirtualBox
+VMware Workstation
+Advantages
+Easy to use
+Disadvantages
+Slower
+Hypervisor Comparison
+Type 1	Type 2
+Direct on hardware	Runs on OS
+Faster	Slower
+Enterprise use	Personal/testing
+More secure	Less secure
+Deep Viva Question
+Why is Type 1 hypervisor preferred in cloud datacenters?
+
+Because it provides:
+
+better performance
+lower overhead
+stronger isolation
+direct hardware access
+7. Virtualization Architecture
+Main Components
+Physical Hardware
+Hypervisor
+Virtual Machines
+Guest Operating Systems
+Virtual Applications
+Flow
+
+Hardware → Hypervisor → Virtual Machines → Applications
+
+Deep Question
+What is guest OS?
+
+Operating system running inside a VM.
+
+8. Virtualization Software
+Examples
+VMware
+VirtualBox
+KVM
+Xen
+Hyper-V
+Deep Question
+Which virtualization software is open-source?
+
+KVM and Xen.
+
+9. Virtual Clustering
+Definition
+
+A group of interconnected virtual machines working together like a cluster.
+
+Benefits
+High availability
+Load balancing
+Scalability
+Example
+
+Multiple web server VMs handling website traffic.
+
+Deep Question
+Why is virtual clustering useful?
+
+Because failed VM workloads can move to another VM dynamically.
+
+10. Virtualization Applications
+Applications
+Cloud computing
+Testing environments
+Disaster recovery
+Data centers
+Software development
+Server consolidation
+Real Example
+
+Developers testing Linux on Windows using VirtualBox.
+
+11. Pitfalls of Virtualization
+
+VERY IMPORTANT EXTERNAL QUESTION.
+
+Common Problems
+a) Performance Overhead
+
+Virtualization layer consumes resources.
+
+b) VM Sprawl
+
+Too many unmanaged VMs.
+
+c) Security Risks
+
+Compromised hypervisor affects many VMs.
+
+d) Single Point Failure
+
+Physical host failure affects all VMs.
+
+e) Licensing Complexity
+
+Software licenses become difficult to manage.
+
+Deep Question
+What is VM Sprawl?
+
+Uncontrolled growth of virtual machines causing:
+
+resource wastage
+management complexity
+12. Virtualization in Grid Computing
+Definition
+
+Virtualization enables flexible resource allocation in grids.
+
+Benefits
+Better resource utilization
+Isolation
+Dynamic allocation
+Deep Question
+Why was virtualization added to grids?
+
+To improve:
+
+flexibility
+resource sharing
+workload balancing
+13. Virtualization in Cloud Computing
+
+VERY IMPORTANT.
+
+Role
+
+Virtualization is backbone of cloud infrastructure.
+
+Cloud Providers Use It For
+VM provisioning
+Resource pooling
+Isolation
+Auto scaling
+Multi-tenancy
+Example
+
+AWS EC2 creates virtual servers dynamically using virtualization.
+
+Deep Viva Question
+What happens internally when EC2 instance is launched?
+Hypervisor allocates resources
+Virtual disk attached
+Virtual network assigned
+Guest OS booted
+Security rules applied
+14. Virtualization and Cloud Security
+
+VERY IMPORTANT SECURITY QUESTION.
+
+Security Benefits
+Isolation between VMs
+Sandboxing
+Snapshot recovery
+Controlled access
+Risks
+Hypervisor attacks
+VM escape
+Shared resource vulnerabilities
+Deep Question
+What is VM Escape?
+
+When malicious code inside VM accesses host/hypervisor.
+
+Very dangerous attack.
+
+15. Anatomy of Cloud Infrastructure
+
+VERY IMPORTANT.
+
+Components
+Physical Servers
+Storage Systems
+Networks
+Hypervisors
+Virtual Machines
+Management Software
+Architecture Flow
+
+Datacenter → Physical Hardware → Hypervisor → VMs → Cloud Services
+
+Deep Question
+Why are datacenters important in cloud computing?
+
+Because they provide:
+
+massive infrastructure
+redundancy
+scalability
+power/cooling/networking
+16. Virtual Infrastructure
+Definition
+
+Combination of virtualized:
+
+compute
+storage
+network resources
+
+managed centrally.
+
+Benefits
+Flexibility
+Automation
+Reduced hardware dependency
+17. CPU Virtualization
+
+VERY IMPORTANT.
+
+Definition
+
+Creating virtual CPUs for virtual machines.
+
+How It Works
+
+Hypervisor shares physical CPU among multiple VMs.
+
+Deep Question
+What is CPU scheduling in virtualization?
+
+Hypervisor allocates CPU time among VMs.
+
+Hardware-Assisted Virtualization
+
+Modern CPUs support virtualization:
+
+Intel VT-x
+AMD-V
+Deep Viva Question
+Why are Intel VT-x and AMD-V important?
+
+They improve:
+
+virtualization efficiency
+performance
+security
+
+by providing hardware-level support.
+
+18. Network Virtualization
+
+VERY IMPORTANT.
+
+Definition
+
+Creating virtual networks independent of physical network hardware.
+
+Examples
+VLAN
+SDN
+Virtual switches
+Benefits
+Flexibility
+Isolation
+Better management
+Deep Question
+What is Software Defined Networking (SDN)?
+
+Network control managed through software instead of hardware devices.
+
+19. Storage Virtualization
+
+VERY IMPORTANT.
+
+Definition
+
+Combining multiple storage devices into one logical storage resource.
+
+Benefits
+Easier management
+Better scalability
+Improved utilization
+Example
+
+Multiple disks appear as one storage pool.
+
+Deep Question
+Why is storage virtualization useful in cloud?
+
+Because cloud providers manage petabytes of distributed storage efficiently.
+
+MOST IMPORTANT COMPARISON
+Virtualization vs Cloud Computing
+Virtualization	Cloud Computing
+Technology	Service model
+Creates virtual resources	Delivers services
+Foundation of cloud	Uses virtualization
+Focus on abstraction	Focus on delivery
+MOST IMPORTANT COMPARISON
+VM vs Container
+
+VERY FAVORITE EXTERNAL QUESTION.
+
+VM	Container
+Has full OS	Shares host OS
+Heavy	Lightweight
+More isolation	Faster startup
+Higher resource usage	Lower resource usage
+Example
+Technology	Type
+VirtualBox	VM
+Docker	Container
+Deep Viva Question
+Why are containers faster than VMs?
+
+Because containers do not boot complete operating systems.
+
+MOST IMPORTANT REAL EXAMPLES
+Technology	Purpose
+VMware ESXi	Hypervisor
+AWS EC2	Virtual Machine
+Docker	Containerization
+Kubernetes	Container orchestration
+Hyper-V	Virtualization
+VirtualBox	Desktop virtualization
+Common Viva Trap Questions
+Q. Is Docker a hypervisor?
+Answer
+
+No.
+
+Docker is containerization technology.
+
+Q. Does each VM have separate OS?
+Answer
+
+Yes.
+
+Each VM has its own guest OS.
+
+Q. Which is lighter — VM or Container?
+Answer
+
+Container.
+
+Q. Is virtualization only for servers?
+Answer
+
+No.
+
+It can virtualize:
+
+storage
+network
+desktops
+applications
+Q. Why is virtualization called abstraction?
+
+Because physical hardware details are hidden from users.
+
+External-Level Questions
+1. What is paravirtualization?
+
+Guest OS modified to interact efficiently with hypervisor.
+
+2. What is full virtualization?
+
+Complete hardware simulation without modifying guest OS.
+
+3. What is live migration?
+
+Moving running VM from one host to another without downtime.
+
+4. Why is live migration useful?
+
+For:
+
+maintenance
+load balancing
+fault tolerance
+5. Explain resource pooling.
+
+Multiple users share same physical infrastructure through virtualization.
+
+Last-Minute Rapid Fire
+What is virtualization?
+
+Creating virtual resources from physical hardware.
+
+What is hypervisor?
+
+Software managing virtual machines.
+
+What is VM?
+
+Software-based computer.
+
+What is Type 1 hypervisor?
+
+Runs directly on hardware.
+
+What is Type 2 hypervisor?
+
+Runs on operating system.
+
+What is VM sprawl?
+
+Uncontrolled increase in VMs.
+
+What is containerization?
+
+OS-level virtualization.
+
+What is CPU virtualization?
+
+Sharing CPU among VMs.
+
+What is network virtualization?
+
+Creating virtual networks.
+
+What is storage virtualization?
+
+Combining storage into logical pools.

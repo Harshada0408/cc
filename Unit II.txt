@@ -1,0 +1,581 @@
+Unit II — Data Storage and Cloud Computing Viva Questions & Answers
+
+This unit is VERY important because externals often ask:
+
+storage architecture
+SAN vs NAS
+cloud storage internals
+distributed storage
+scalability
+data-intensive systems
+file systems
+WAN/LAN differences
+
+This unit also connects heavily with:
+
+AWS S3
+Google Cloud Storage
+Hadoop
+Distributed databases
+1. What is Data Storage?
+Short Answer
+
+Data storage is the process of saving digital information in storage devices or systems for future access.
+
+Detailed Answer
+
+In cloud computing, data storage means storing:
+
+files
+databases
+applications
+backups
+multimedia
+
+on remote servers instead of local machines.
+
+Real World Example
+
+When you upload photos to:
+
+Google Photos
+Google Drive
+
+the data is stored in distributed cloud storage systems.
+
+2. What is Enterprise Data Storage?
+Answer
+
+Enterprise Data Storage refers to large-scale storage systems used by organizations to store and manage huge volumes of data securely and efficiently.
+
+Features
+High capacity
+Backup & recovery
+Security
+Fault tolerance
+Scalability
+Centralized management
+Example
+
+Banks storing:
+
+customer records
+transactions
+loan data
+CCTV backups
+Deep Viva Question
+Why is enterprise storage different from personal storage?
+Personal Storage	Enterprise Storage
+Small-scale	Large-scale
+Basic backup	Advanced redundancy
+Less security	High security
+Single user	Multiple departments/users
+3. Direct Attached Storage (DAS)
+
+VERY COMMON QUESTION.
+
+Definition
+
+Storage directly connected to a computer/server without a network.
+
+Examples
+Hard disk
+SSD
+USB drive
+Architecture
+
+Computer ↔ Storage Device
+
+Advantages
+Simple
+Cheap
+Fast local access
+Disadvantages
+Poor scalability
+Difficult sharing
+Limited accessibility
+Real Example
+
+Laptop internal SSD.
+
+Deep Question
+Why is DAS not suitable for cloud computing?
+
+Because cloud requires:
+
+remote accessibility
+resource sharing
+scalability
+centralized management
+
+DAS lacks these features.
+
+4. Storage Area Network (SAN)
+
+VERY IMPORTANT.
+
+Definition
+
+A high-speed dedicated network connecting servers to storage devices.
+
+Architecture
+
+Servers ↔ SAN Switch ↔ Storage Arrays
+
+Characteristics
+Block-level storage
+High speed
+Centralized storage
+Enterprise-grade
+Advantages
+Very fast
+Highly scalable
+Better backup
+High availability
+Disadvantages
+Expensive
+Complex setup
+Real Example
+
+Large banks using Fibre Channel SANs.
+
+Deep Viva Question
+Why is SAN faster than NAS?
+
+Because SAN operates at:
+
+block level
+dedicated high-speed network
+
+NAS works over normal LAN and file-level access.
+
+5. Network Attached Storage (NAS)
+
+VERY IMPORTANT COMPARISON QUESTION.
+
+Definition
+
+Storage connected to a network allowing multiple users/devices to access files.
+
+Characteristics
+File-level storage
+Shared over LAN
+Easier management
+Examples
+Synology NAS
+Office file server
+Advantages
+Easy file sharing
+Cost effective
+Simple configuration
+Disadvantages
+Slower than SAN
+Network congestion possible
+SAN vs NAS Table
+Feature	SAN	NAS
+Access Type	Block-level	File-level
+Speed	Very High	Moderate
+Cost	Expensive	Cheaper
+Complexity	High	Low
+Network	Dedicated	LAN
+External-Level Question
+Which is better for databases — SAN or NAS?
+Answer
+
+SAN because databases require:
+
+low latency
+high throughput
+block-level access
+6. Data Storage Management
+Definition
+
+Process of organizing, protecting, monitoring, and maintaining stored data.
+
+Functions
+Backup
+Recovery
+Replication
+Compression
+Security
+Monitoring
+Deep Question
+Why is storage management critical in cloud computing?
+
+Because cloud handles:
+
+massive data volumes
+multiple users
+distributed systems
+
+Poor management causes:
+
+data loss
+slow performance
+high costs
+7. File System
+
+VERY IMPORTANT BASIC QUESTION.
+
+Definition
+
+A file system organizes how files are:
+
+stored
+named
+accessed
+managed
+Examples
+NTFS
+FAT32
+ext4
+Cloud File Systems
+
+Examples:
+
+Google File System (GFS)
+Hadoop Distributed File System (HDFS)
+Deep Question
+Difference between normal file system and distributed file system?
+Normal FS	Distributed FS
+Single machine	Multiple machines
+Limited scalability	Highly scalable
+Local access	Network access
+Lower fault tolerance	Replication supported
+8. Cloud Data Stores
+Definition
+
+Cloud-based systems for storing structured/unstructured data.
+
+Types
+a) Object Storage
+
+Stores data as objects.
+
+Example
+
+AWS S3, Google Cloud Storage.
+
+b) Block Storage
+
+Storage divided into blocks.
+
+Example
+
+AWS EBS.
+
+c) File Storage
+
+Hierarchical file storage.
+
+Example
+
+Amazon EFS.
+
+Deep Question
+Why is object storage popular in cloud?
+
+Because it provides:
+
+unlimited scalability
+metadata support
+low cost
+internet accessibility
+9. Using Grids for Data Storage
+Definition
+
+Grid storage uses distributed computers/resources together for storage and processing.
+
+Features
+Resource sharing
+Distributed management
+Parallel access
+Example
+
+Scientific organizations sharing storage across countries.
+
+Deep Question
+Difference between Grid Storage and Cloud Storage?
+Grid Storage	Cloud Storage
+Collaborative resource sharing	Service-based model
+Academic/scientific use	Commercial use
+Less virtualization	Heavy virtualization
+10. Cloud Storage
+
+VERY IMPORTANT.
+
+Definition
+
+Cloud storage stores data on remote servers accessible through internet.
+
+Examples
+Google Drive
+Dropbox
+AWS S3
+Advantages
+Accessible anywhere
+Scalable
+Backup & recovery
+Pay-as-you-go
+Disadvantages
+Internet dependency
+Security concerns
+Latency
+Deep Question
+How does cloud storage achieve fault tolerance?
+
+Through:
+
+replication
+distributed storage
+redundancy
+
+Data copies stored across multiple servers/datacenters.
+
+11. Data Management in Cloud Storage
+Includes
+Data organization
+Replication
+Security
+Lifecycle management
+Backup
+Compression
+Deep Question
+What is data replication?
+
+Creating multiple copies of data across servers.
+
+Purpose
+fault tolerance
+high availability
+disaster recovery
+12. Provisioning Cloud Storage
+Definition
+
+Allocating storage resources dynamically based on user needs.
+
+Example
+
+Increasing Google Cloud Storage bucket capacity automatically.
+
+Types
+Type	Meaning
+Thin Provisioning	Allocate when needed
+Thick Provisioning	Allocate upfront
+Deep Question
+Why is thin provisioning efficient?
+
+Because storage is allocated only when actually used.
+
+Reduces:
+
+wastage
+operational cost
+13. Data Intensive Technologies for Cloud Computing
+
+VERY IMPORTANT MODERN QUESTION.
+
+Definition
+
+Technologies designed to process/store massive datasets efficiently.
+
+Examples
+Hadoop
+MapReduce
+Spark
+NoSQL Databases
+Hadoop
+
+Framework for distributed storage & processing.
+
+Uses:
+
+HDFS
+MapReduce
+Spark
+
+Fast in-memory processing framework.
+
+NoSQL Databases
+
+Examples:
+
+MongoDB
+Cassandra
+
+Used for:
+
+unstructured data
+scalability
+Deep Viva Question
+Why are traditional databases insufficient for big data?
+
+Because traditional databases struggle with:
+
+huge scale
+unstructured data
+distributed processing
+14. Cloud Storage from LANs to WANs
+LAN (Local Area Network)
+
+Small geographical area.
+
+Example
+
+College lab network.
+
+WAN (Wide Area Network)
+
+Large geographical area.
+
+Example
+
+Internet.
+
+Deep Question
+Why is WAN important in cloud computing?
+
+Because cloud datacenters communicate globally over WANs.
+
+LAN vs WAN
+LAN	WAN
+Small area	Large area
+Faster	Comparatively slower
+Private ownership	Public/shared networks
+15. Cloud Characteristics in Storage
+Main Characteristics
+Scalability
+Elasticity
+Availability
+Reliability
+Multi-tenancy
+Pay-per-use
+Deep Question
+What is multi-tenancy?
+
+Multiple users share same infrastructure securely.
+
+Example
+
+Many users storing files on same AWS infrastructure.
+
+16. Distributed Data Storage
+
+VERY IMPORTANT.
+
+Definition
+
+Data stored across multiple physical machines/locations.
+
+Benefits
+Fault tolerance
+Faster access
+Scalability
+Reliability
+Example
+
+Google stores copies of data in multiple datacenters.
+
+Deep Viva Question
+Why does distributed storage improve reliability?
+
+Because failure of one server does not destroy all copies of data.
+
+CAP Theorem (External-Level Question)
+
+Very advanced question externals may ask.
+
+Definition
+
+Distributed systems cannot simultaneously guarantee:
+
+Consistency
+Availability
+Partition Tolerance
+
+Only two can be fully achieved together.
+
+Example
+
+NoSQL systems often prioritize:
+
+availability
+partition tolerance
+Most Important Real Examples
+Technology	Category
+AWS S3	Object Storage
+Google Cloud Storage	Cloud Storage
+Amazon EBS	Block Storage
+HDFS	Distributed File System
+NAS Server	File-level storage
+SAN	Block-level enterprise storage
+Common Viva Trap Questions
+Q. Is NAS a cloud storage?
+Answer
+
+No.
+
+NAS is network-based storage inside an organization.
+
+Cloud storage is internet-based and highly scalable.
+
+Q. Does cloud storage store data in one server?
+Answer
+
+No.
+
+Cloud providers distribute and replicate data across multiple servers/datacenters.
+
+Q. Why is SAN costly?
+Answer
+
+Because it requires:
+
+dedicated infrastructure
+high-speed networking
+specialized hardware
+Q. Difference between object and block storage?
+Object Storage	Block Storage
+Stores as objects	Stores as blocks
+Good for media/files	Good for databases
+Highly scalable	High performance
+Rapid Fire Viva Questions
+What is DAS?
+
+Directly attached storage.
+
+What is SAN?
+
+Dedicated high-speed storage network.
+
+What is NAS?
+
+Network-based shared file storage.
+
+What is cloud storage?
+
+Internet-based remote storage.
+
+What is distributed storage?
+
+Data stored across multiple systems.
+
+What is replication?
+
+Creating multiple copies of data.
+
+What is HDFS?
+
+Hadoop Distributed File System.
+
+What is object storage?
+
+Storage system storing data as objects.
+
+What is provisioning?
+
+Allocating resources dynamically.
+
+What is thin provisioning?
+
+Allocating storage only when required.

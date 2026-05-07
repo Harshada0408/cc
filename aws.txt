@@ -1,0 +1,396 @@
+What is Amazon Web Services (AWS)?
+
+AWS = Amazon Web Services.
+
+It is Amazon’s cloud computing platform.
+
+Just like:
+
+Google Cloud Platform (GCP)
+Microsoft Azure
+
+AWS provides:
+
+servers,
+storage,
+databases,
+AI services,
+networking,
+deployment tools,
+cloud infrastructure
+
+through the internet.
+
+Simple Understanding
+
+Instead of buying physical servers yourself:
+
+AWS lets you:
+
+rent computing resources,
+deploy applications,
+store data,
+run AI models,
+host websites
+
+on Amazon’s global infrastructure.
+
+AWS is the Biggest Cloud Provider
+
+Cloud market leaders:
+
+Provider	Popularity
+AWS	#1
+Azure	#2
+GCP	#3
+
+AWS is widely used in:
+
+startups,
+enterprises,
+fintech,
+streaming,
+gaming,
+AI systems.
+Main Categories of AWS Services
+Category	Purpose
+Compute	Run apps
+Storage	Store files
+Databases	Store data
+Networking	Internet communication
+AI/ML	Artificial intelligence
+Security	Access management
+Analytics	Big data analysis
+DevOps	Deployment automation
+AWS Compute Services
+1. EC2 (Elastic Compute Cloud)
+
+MOST important AWS service.
+
+Equivalent in GCP:
+→ Compute Engine.
+
+What is EC2?
+
+Virtual machine in the cloud.
+
+You get:
+
+your own server,
+Linux/Windows machine,
+full control.
+
+You manage:
+
+OS,
+software,
+security,
+deployment.
+Used For
+web hosting,
+backend servers,
+APIs,
+gaming servers,
+AI workloads.
+Example
+
+Instead of buying a laptop/server:
+AWS gives you a virtual server online.
+
+2. Elastic Beanstalk
+
+Equivalent to:
+→ App Engine.
+
+What it does
+
+Deploys apps easily.
+
+You upload:
+
+Flask app,
+Node app,
+Java app.
+
+AWS handles:
+
+scaling,
+deployment,
+load balancing.
+Beginner Friendly
+
+Much easier than EC2.
+
+3. Lambda
+
+Equivalent to:
+→ Cloud Functions / serverless computing.
+
+What is Lambda?
+
+Runs code without servers.
+
+You upload small functions.
+
+AWS runs them:
+
+only when triggered.
+Example
+
+Run code:
+
+when image uploaded,
+when API called,
+when button clicked.
+AWS Storage Services
+4. S3 (Simple Storage Service)
+
+One of AWS’s MOST famous services.
+
+Equivalent:
+→ Cloud Storage.
+
+Stores
+images,
+videos,
+files,
+backups,
+static websites.
+
+Uses:
+
+buckets.
+Real Usage
+
+Many websites store images in S3.
+
+5. EBS (Elastic Block Store)
+
+Storage attached to EC2 virtual machines.
+
+Equivalent:
+→ Persistent Disk.
+
+AWS Database Services
+6. RDS (Relational Database Service)
+
+Managed SQL database.
+
+Supports:
+
+MySQL,
+PostgreSQL,
+MariaDB,
+SQL Server.
+
+Equivalent:
+→ Cloud SQL.
+
+7. DynamoDB
+
+NoSQL database.
+
+Equivalent:
+→ Firestore/Bigtable.
+
+Features
+serverless,
+scalable,
+fast.
+
+Used heavily in AWS apps.
+
+Networking Services
+8. VPC (Virtual Private Cloud)
+
+Private network in AWS.
+
+Controls:
+
+routing,
+security,
+internal communication.
+
+Equivalent:
+→ GCP VPC.
+
+9. Route 53
+
+DNS/domain management service.
+
+Equivalent:
+→ Cloud DNS.
+
+AI & ML Services
+10. SageMaker
+
+AWS AI/ML platform.
+
+Equivalent:
+→ Vertex AI.
+
+Used for:
+
+training models,
+deploying AI,
+machine learning pipelines.
+Security Services
+11. IAM
+
+Identity and Access Management.
+
+VERY IMPORTANT.
+
+Controls:
+
+permissions,
+roles,
+access.
+
+Exactly like GCP IAM.
+
+12. CloudFront
+
+CDN (Content Delivery Network).
+
+Distributes content globally.
+
+Makes websites faster.
+
+Equivalent:
+→ Cloud CDN.
+
+DevOps Services
+13. CodePipeline
+
+CI/CD automation pipeline.
+
+Equivalent:
+→ Cloud Build + CI/CD.
+
+14. CloudFormation
+
+Infrastructure as Code.
+
+Creates AWS infrastructure automatically using templates.
+
+Equivalent:
+→ Terraform/Deployment Manager.
+
+AWS Global Infrastructure
+
+AWS has:
+
+regions,
+availability zones,
+data centers worldwide.
+
+Example regions:
+
+Mumbai
+Singapore
+US-East
+London
+AWS Pricing
+
+Mostly pay-as-you-go.
+
+You pay for:
+
+compute time,
+storage,
+networking,
+database usage.
+AWS Free Tier
+
+Provides limited free usage:
+
+EC2 hours,
+S3 storage,
+Lambda usage.
+
+Good for learning.
+
+AWS Deployment Flow Example
+VS Code
+↓
+GitHub
+↓
+AWS Console / CLI
+↓
+EC2 / Elastic Beanstalk
+↓
+Live Website
+AWS vs GCP
+Feature	AWS	GCP
+Market Share	Higher	Lower
+Simplicity	More complex	Simpler
+AI/ML	Strong	Very strong
+Beginner Friendly	Medium	Better
+Enterprise Usage	Massive	Growing
+Serverless	Lambda	Cloud Run/App Engine
+GCP vs AWS Service Mapping
+GCP	AWS
+App Engine	Elastic Beanstalk
+Compute Engine	EC2
+Cloud Storage	S3
+Firestore	DynamoDB
+Cloud SQL	RDS
+Vertex AI	SageMaker
+Cloud Functions	Lambda
+IAM	IAM
+Cloud Run	ECS/Fargate
+Which is Easier for Beginners?
+
+Usually:
+
+Easier
+
+Google Cloud
+
+Because:
+
+cleaner UI,
+simpler deployment,
+better student experience.
+More Industry Demand
+
+Amazon AWS
+
+Because:
+
+huge enterprise adoption,
+more companies use it.
+Which Should YOU Learn?
+
+Current best order for you:
+
+Flask
+GCP basics
+App Engine / Cloud Run
+Firebase
+AWS basics
+Docker
+REST APIs
+Kubernetes
+AI deployment
+Important AWS Terms
+Term	Meaning
+EC2	Virtual machine
+S3	File storage
+Lambda	Serverless functions
+RDS	SQL database
+IAM	Permissions
+VPC	Private network
+Beanstalk	Easy app deployment
+SageMaker	AI/ML platform
+Real Industry Usage
+
+Examples:
+
+Company	Likely Usage
+Netflix	AWS
+Spotify	GCP
+Startups	AWS/GCP
+AI Companies	GCP often preferred
+Enterprises	AWS heavily used

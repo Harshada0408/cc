@@ -1,0 +1,800 @@
+Unit IV — Cloud Platforms and Cloud Applications Viva Questions & Answers
+This unit is EXTREMELY important because externals usually ask:
+
+
+AWS services
+
+
+EC2
+
+
+DynamoDB
+
+
+Azure basics
+
+
+Google App Engine
+
+
+OpenStack
+
+
+real-world cloud applications
+
+
+This is also the most practical unit.
+
+1. What is AWS?
+VERY COMMON FIRST QUESTION.
+
+Definition
+Amazon Web Services is a cloud computing platform provided by Amazon offering:
+
+
+compute
+
+
+storage
+
+
+databases
+
+
+networking
+
+
+AI services
+
+
+analytics
+
+
+on-demand through the internet.
+
+Deep Answer
+AWS provides scalable cloud infrastructure using a pay-as-you-go model.
+It supports:
+
+
+IaaS
+
+
+PaaS
+
+
+Serverless computing
+
+
+
+Real Example
+Netflix heavily uses AWS for streaming infrastructure.
+
+2. Why is AWS Popular?
+Answer
+Because AWS provides:
+
+
+global infrastructure
+
+
+scalability
+
+
+reliability
+
+
+security
+
+
+many cloud services
+
+
+flexible pricing
+
+
+
+Deep Question
+Why do startups prefer AWS?
+Because:
+
+
+no initial hardware investment
+
+
+fast deployment
+
+
+automatic scaling
+
+
+free tier availability
+
+
+
+3. Main Components of AWS
+VERY IMPORTANT.
+
+Major AWS Services
+ServicePurposeEC2Virtual serversS3StorageDynamoDBNoSQL databaseRDSRelational databaseLambdaServerless computingVPCVirtual networking
+
+Deep Question
+Which AWS service provides virtual machines?
+Answer
+EC2 (Elastic Compute Cloud).
+
+4. What is Amazon EC2?
+EXTREMELY IMPORTANT.
+
+Definition
+Amazon EC2 provides virtual servers (instances) in the cloud.
+
+Features
+
+
+Scalable VMs
+
+
+Multiple OS support
+
+
+On-demand computing
+
+
+Auto scaling
+
+
+Elastic IPs
+
+
+
+Example
+Hosting:
+
+
+websites
+
+
+applications
+
+
+databases
+
+
+
+Deep Internal Working Question
+What happens when EC2 instance launches?
+
+
+Hypervisor creates VM
+
+
+CPU/RAM allocated
+
+
+Virtual disk attached
+
+
+OS boots
+
+
+Networking configured
+
+
+
+Types of EC2 Instances
+TypePurposeGeneral PurposeBalanced workloadsCompute OptimizedHeavy computationMemory OptimizedLarge memory appsStorage OptimizedHigh disk workloads
+
+Deep Viva Question
+Why is EC2 called Elastic Compute Cloud?
+Because resources can scale dynamically according to workload.
+
+5. Amazon Storage System
+Usually refers to S3.
+
+What is Amazon S3?
+Amazon S3 is object storage service.
+
+Features
+
+
+Highly scalable
+
+
+Durable
+
+
+Internet-accessible
+
+
+Stores objects/files
+
+
+
+Example
+Storing:
+
+
+images
+
+
+backups
+
+
+videos
+
+
+
+Deep Question
+Why is S3 called object storage?
+Because data is stored as:
+
+
+objects
+
+
+metadata
+
+
+unique identifiers
+
+
+instead of file blocks.
+
+S3 vs EBS
+VERY IMPORTANT.
+S3EBSObject storageBlock storageScalableAttached to EC2Internet accessibleVM storageGood for filesGood for databases
+
+6. Amazon SimpleDB
+
+Definition
+A lightweight NoSQL data store from AWS.
+
+Features
+
+
+Schema-less
+
+
+Automatic indexing
+
+
+Web-service based
+
+
+
+Deep Question
+Why did DynamoDB largely replace SimpleDB?
+Because DynamoDB offers:
+
+
+better scalability
+
+
+lower latency
+
+
+higher performance
+
+
+
+7. DynamoDB
+VERY IMPORTANT.
+
+Definition
+Amazon DynamoDB is a fully managed NoSQL database service.
+
+Features
+
+
+Key-value database
+
+
+Highly scalable
+
+
+Low latency
+
+
+Serverless management
+
+
+
+Real Example
+Used in:
+
+
+gaming
+
+
+IoT
+
+
+e-commerce
+
+
+
+Deep Viva Question
+Why is DynamoDB faster than traditional relational databases for some workloads?
+Because:
+
+
+NoSQL design
+
+
+distributed architecture
+
+
+optimized key-value access
+
+
+
+SQL vs DynamoDB
+SQL DatabaseDynamoDBStructured schemaFlexible schemaTables & joinsKey-value/documentVertical scalingHorizontal scaling
+
+8. Microsoft Azure
+VERY IMPORTANT.
+
+Definition
+Microsoft Azure is Microsoft's cloud computing platform.
+
+Services
+
+
+Virtual machines
+
+
+Databases
+
+
+AI services
+
+
+Networking
+
+
+Storage
+
+
+
+Deep Question
+Why do enterprises prefer Azure?
+Because Azure integrates well with:
+
+
+Windows Server
+
+
+Active Directory
+
+
+Microsoft ecosystem
+
+
+
+9. Azure Core Concepts
+VERY IMPORTANT.
+
+Main Concepts
+
+a) Regions
+Physical datacenter locations.
+
+b) Resource Groups
+Logical containers for resources.
+
+c) Scalability
+Dynamic resource allocation.
+
+d) Availability Zones
+Fault-isolated datacenter locations.
+
+Deep Question
+Why are availability zones important?
+They improve:
+
+
+fault tolerance
+
+
+disaster recovery
+
+
+uptime
+
+
+
+10. SQL Azure
+
+Definition
+Cloud-based relational database service in Azure.
+
+Features
+
+
+Managed SQL database
+
+
+Automatic backups
+
+
+Scalability
+
+
+
+Deep Question
+Difference between SQL Azure and normal SQL Server?
+SQL ServerSQL AzureSelf-managedManaged by AzureLocal serverCloud-basedManual scalingDynamic scaling
+
+11. Windows Azure Platform Appliance
+
+Definition
+Microsoft’s platform integrating:
+
+
+servers
+
+
+storage
+
+
+networking
+
+
+Azure software
+
+
+for private cloud environments.
+
+Purpose
+Allows organizations to deploy Azure-like infrastructure internally.
+
+12. Cloud Computing Applications
+VERY IMPORTANT APPLICATION-BASED QUESTIONS.
+
+a) Healthcare — ECG Analysis in Cloud
+
+Use
+Cloud processes ECG data remotely.
+
+Benefits
+
+
+Faster diagnosis
+
+
+Remote healthcare
+
+
+Large-scale storage
+
+
+
+Example
+Doctors monitoring patients remotely.
+
+Deep Question
+Why is cloud useful in healthcare?
+Because it provides:
+
+
+centralized records
+
+
+remote accessibility
+
+
+scalability
+
+
+AI processing
+
+
+
+b) Biology — Protein Structure Prediction
+
+Use
+Cloud provides massive computational power for biological simulations.
+
+Example
+Protein folding calculations.
+
+Deep Question
+Why is cloud preferred for biological research?
+Because biological computations require:
+
+
+high processing power
+
+
+distributed computing
+
+
+huge storage
+
+
+
+c) Geosciences — Satellite Image Processing
+VERY IMPORTANT APPLICATION.
+
+Use
+Cloud processes massive satellite datasets.
+
+Benefits
+
+
+parallel processing
+
+
+large storage
+
+
+global accessibility
+
+
+
+Example
+Weather forecasting.
+
+Deep Question
+Why are clouds suitable for satellite image processing?
+Because images are:
+
+
+huge
+
+
+computation-intensive
+
+
+distributed globally
+
+
+
+d) CRM and ERP
+VERY IMPORTANT.
+
+CRM (Customer Relationship Management)
+Manages customer interactions.
+Example
+Salesforce
+
+ERP (Enterprise Resource Planning)
+Manages organizational processes:
+
+
+finance
+
+
+HR
+
+
+inventory
+
+
+
+Deep Question
+Why are CRM and ERP moving to cloud?
+Because cloud offers:
+
+
+remote access
+
+
+lower maintenance
+
+
+centralized management
+
+
+scalability
+
+
+
+13. Social Networking Applications
+
+Examples
+
+
+Facebook
+
+
+Instagram
+
+
+LinkedIn
+
+
+
+Why Cloud is Needed?
+Because social networks require:
+
+
+huge scalability
+
+
+distributed storage
+
+
+real-time processing
+
+
+
+Deep Question
+Why do social networking apps need distributed databases?
+Because billions of users generate massive real-time data.
+
+14. Google App Engine (GAE)
+EXTREMELY IMPORTANT.
+You already studied this — externals may ask deeply.
+
+Definition
+Google App Engine is a PaaS platform for deploying applications.
+
+Features
+
+
+Automatic scaling
+
+
+Managed infrastructure
+
+
+Built-in load balancing
+
+
+Supports Python, Java, Node.js, etc.
+
+
+
+Deep Question
+Why is Google App Engine called PaaS?
+Because developers only manage code while Google manages:
+
+
+servers
+
+
+scaling
+
+
+runtime
+
+
+deployment
+
+
+
+Workflow of GAE
+Developer → Upload Code → Google Infrastructure → Auto Deployment
+
+Deep Viva Question
+Difference between EC2 and Google App Engine?
+EC2Google App EngineIaaSPaaSUser manages VMGoogle manages infrastructureMore controlEasier deployment
+
+15. OpenStack Architecture
+VERY IMPORTANT.
+
+What is OpenStack?
+OpenStack is an open-source cloud computing platform.
+
+Purpose
+Used to create:
+
+
+private clouds
+
+
+public clouds
+
+
+
+Main Components
+ComponentPurposeNovaComputeSwiftObject storageNeutronNetworkingCinderBlock storageKeystoneAuthenticationGlanceVM images
+
+Deep Question
+Why is OpenStack important?
+Because organizations can build their own cloud infrastructure without depending entirely on commercial providers.
+
+Deep Architecture Question
+Explain Nova in OpenStack.
+Nova manages:
+
+
+VM creation
+
+
+scheduling
+
+
+compute resources
+
+
+Similar to EC2.
+
+OpenStack vs AWS
+OpenStackAWSOpen-sourceCommercialSelf-managedFully managedFlexibleEasier deployment
+
+VERY IMPORTANT COMPARISONS
+AWS vs Azure vs GCP
+FeatureAWSAzureGCPPopularityHighestEnterprise-focusedStrong in AIStrengthHuge servicesMicrosoft integrationData/AIComputeEC2Azure VMCompute Engine
+
+Cloud Applications Summary Table
+DomainCloud UsageHealthcareECG analysisBiologyProtein predictionGeoscienceSatellite processingCRMCustomer managementERPEnterprise managementSocial MediaDistributed scaling
+
+Common Viva Trap Questions
+
+Q. Is EC2 serverless?
+Answer
+No.
+EC2 provides virtual machines.
+AWS Lambda is serverless.
+
+Q. Is DynamoDB relational?
+Answer
+No.
+It is NoSQL.
+
+Q. Is Google App Engine IaaS?
+Answer
+No.
+It is PaaS.
+
+Q. Is OpenStack a cloud service provider?
+Answer
+No.
+It is a cloud platform software.
+
+Q. Which is more managed — EC2 or App Engine?
+Answer
+App Engine.
+
+External-Level Questions
+
+1. What is auto scaling in AWS?
+Automatically increasing/decreasing resources based on workload.
+
+2. What is elasticity in cloud platforms?
+Dynamic resource adjustment according to demand.
+
+3. Why are NoSQL databases preferred in cloud?
+Because they provide:
+
+
+scalability
+
+
+distributed storage
+
+
+flexible schema
+
+
+
+4. Why are cloud applications globally accessible?
+Because cloud datacenters are connected through internet/WANs.
+
+5. Explain multi-tenancy in cloud platforms.
+Multiple customers share same infrastructure securely.
+
+Last-Minute Rapid Fire
+What is AWS?
+Amazon cloud platform.
+What is EC2?
+Virtual server service.
+What is S3?
+Object storage service.
+What is DynamoDB?
+NoSQL cloud database.
+What is Azure?
+Microsoft cloud platform.
+What is SQL Azure?
+Cloud relational database.
+What is GAE?
+Google App Engine PaaS.
+What is OpenStack?
+Open-source cloud platform.
+What is CRM?
+Customer Relationship Management.
+What is ERP?
+Enterprise Resource Planning.

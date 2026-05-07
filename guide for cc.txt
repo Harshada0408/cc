@@ -1,0 +1,350 @@
+Complete Step-by-Step Guide to Deploy Bookery on Google App Engine
+Save this as your personal deployment notes.
+
+PART 1 — BEFORE STARTING
+What you need
+You should have:
+
+
+A Google Cloud account
+
+
+Billing enabled ($300 credits are enough)
+
+
+Your project uploaded on GitHub
+
+
+Your Flask project working locally
+
+
+
+PART 2 — OPEN GOOGLE CLOUD SHELL
+Step 1
+Open:
+https://console.cloud.google.com
+
+Step 2
+Select your Google Cloud project from top bar.
+Example:
+project-101-495510
+
+Step 3
+Open Cloud Shell.
+Top-right terminal icon:
+>_
+Click it.
+Wait until terminal opens.
+You will see:
+Welcome to Cloud Shell
+
+PART 3 — CLONE YOUR GITHUB PROJECT
+Step 4
+Run this INSIDE CLOUD SHELL:
+git clone https://github.com/Harshada0408/the-bookery.git
+
+Step 5
+Check files:
+ls
+You should see:
+the-bookery
+
+Step 6
+Enter project folder:
+cd the-bookery
+
+Step 7
+Check files inside project:
+ls
+You should see files like:
+app.pytemplatesstaticREADME.md
+OR maybe:
+main.py
+
+PART 4 — IDENTIFY MAIN FLASK FILE
+IMPORTANT.
+You must identify:
+
+
+your Flask file name,
+
+
+and Flask variable name.
+
+
+
+Example 1
+If file is:
+app.py
+and inside:
+app = Flask(__name__)
+then deployment command becomes:
+app:app
+
+Example 2
+If file is:
+main.py
+and inside:
+app = Flask(__name__)
+then:
+main:app
+
+PART 5 — INSTALL REQUIRED PACKAGES
+Step 8
+Install Flask and Gunicorn:
+pip install flask gunicorn
+
+Why Gunicorn?
+Gunicorn is production server.
+Google App Engine does NOT use Flask’s built-in development server.
+Gunicorn runs Flask professionally on cloud servers.
+
+PART 6 — CREATE requirements.txt
+Step 9
+Run:
+pip freeze > requirements.txt
+
+Why?
+This creates a list of ALL Python libraries your app needs.
+Example:
+Flask==3.0.0gunicorn==22.0.0firebase-admin==6.5.0
+During deployment:
+Google automatically installs everything from this file.
+
+PART 7 — CREATE app.yaml
+Step 10
+Create file:
+nano app.yaml
+
+Step 11
+Paste this.
+IF your file is app.py:
+runtime: python311entrypoint: gunicorn -b :$PORT app:app
+IF your file is main.py:
+runtime: python311entrypoint: gunicorn -b :$PORT main:app
+
+Understanding this
+runtime: python311
+Means:
+Use Python 3.11 environment
+
+entrypoint
+Means:
+Start my app using this command
+
+gunicorn -b :$PORT
+Means:
+Run Gunicorn web server on Google's provided port
+
+app:app
+Means:
+filename : flask_variable
+Example:
+app.py → app variable
+
+PART 8 — SAVE app.yaml
+Inside nano editor:
+Save
+Press:
+CTRL + O
+Press Enter.
+
+Exit
+Press:
+CTRL + X
+
+PART 9 — TEST LOCALLY
+Step 12
+Run:
+python app.py
+OR:
+flask run
+
+Why?
+Before deploying:
+you MUST ensure app works locally.
+If local app crashes,
+cloud deployment also fails.
+
+PART 10 — CREATE APP ENGINE SERVICE
+ONLY FIRST TIME.
+Step 13
+Run:
+gcloud app create
+
+Step 14
+Choose region.
+Recommended:
+asia-south1
+(Mumbai)
+
+IMPORTANT
+You can choose region ONLY ONCE for a project.
+Cannot change later easily.
+
+PART 11 — DEPLOY PROJECT
+Step 15
+Run:
+gcloud app deploy
+
+What happens now?
+Google:
+
+
+uploads files,
+
+
+reads app.yaml,
+
+
+installs requirements,
+
+
+creates server,
+
+
+starts Flask app.
+
+
+
+PART 12 — WAIT
+Deployment may take:
+
+
+2 to 10 minutes.
+
+
+Do NOT close terminal.
+
+PART 13 — OPEN WEBSITE
+Step 16
+Run:
+gcloud app browse
+
+What happens?
+Browser opens live app URL.
+Example:
+https://project-id.appspot.com
+Now your Bookery project is LIVE.
+
+PART 14 — IMPORTANT COMMANDS
+Check files
+ls
+
+Enter folder
+cd foldername
+
+Go back one folder
+cd ..
+
+Go home
+cd ~
+
+Delete folder
+rm -rf foldername
+
+PART 15 — COMMON ERRORS
+ERROR 1
+ModuleNotFoundError
+Fix
+Missing package.
+Run:
+pip install package-name
+Then regenerate:
+pip freeze > requirements.txt
+
+ERROR 2
+Failed to start application
+Usually caused by:
+
+
+wrong app.yaml,
+
+
+wrong Flask variable,
+
+
+wrong filename.
+
+
+
+ERROR 3
+gunicorn not found
+Fix
+Install it:
+pip install gunicorn
+
+ERROR 4
+No such file or directory
+Usually:
+wrong folder.
+Check location:
+pwd
+
+PART 16 — COST ESTIMATION
+For your Bookery project:
+Practice deployment cost
+Usually:
+Almost free
+Maybe:
+
+
+few cents,
+
+
+under $1.
+
+
+
+Your $300 credits
+More than enough for:
+
+
+learning,
+
+
+deployment practice,
+
+
+demos,
+
+
+portfolio hosting.
+
+
+
+PART 17 — AFTER DEMO (OPTIONAL)
+To avoid unnecessary usage later:
+Disable app
+Go to:
+
+
+App Engine
+
+
+Versions
+
+
+Stop version
+
+
+OR disable billing later.
+
+FINAL QUICK COMMAND FLOW
+git clone YOUR_REPO_LINKcd the-bookerypip install flask gunicornpip freeze > requirements.txtnano app.yaml
+Paste:
+runtime: python311entrypoint: gunicorn -b :$PORT app:app
+Save:
+
+
+CTRL + O
+
+
+Enter
+
+
+CTRL + X
+
+
+Then:
+gcloud app creategcloud app deploygcloud app browse

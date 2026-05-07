@@ -1,0 +1,389 @@
+COMPLETE WORKING STEPS — GOOGLE APP ENGINE FLASK WEB APP DEPLOYMENT
+
+Use these exact steps tomorrow in lab.
+
+PART 1 — CREATE PROJECT
+STEP 1
+
+Open:
+
+https://console.cloud.google.com
+STEP 2
+
+Create new project.
+
+Example project name:
+
+my-flask-webapp
+
+Wait until project is created.
+
+STEP 3
+
+Select your project from top bar.
+
+VERY IMPORTANT.
+
+PART 2 — ENABLE BILLING
+STEP 4
+
+Attach billing account.
+
+Even for free-tier usage:
+billing must be enabled.
+
+PART 3 — ENABLE REQUIRED APIS MANUALLY
+STEP 5
+
+Go to:
+
+APIs & Services → Library
+
+Enable these APIs ONE BY ONE.
+
+API 1
+
+Search:
+
+App Engine Admin API
+
+Click:
+
+ENABLE
+API 2
+
+Search:
+
+Cloud Build API
+
+Enable it.
+
+API 3
+
+Search:
+
+Artifact Registry API
+
+Enable it.
+
+PART 4 — OPEN CLOUD SHELL
+STEP 6
+
+Click Cloud Shell terminal icon:
+
+>_
+
+Wait until terminal opens.
+
+PART 5 — CREATE PROJECT FOLDER
+STEP 7
+
+Run:
+
+mkdir hello-app
+STEP 8
+
+Enter folder:
+
+cd hello-app
+PART 6 — CREATE FLASK APP
+STEP 9
+
+Create Python file:
+
+nano main.py
+STEP 10
+
+Paste this:
+
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return "<h1>Hello from Harshada!</h1>"
+STEP 11 — SAVE FILE
+
+Press:
+
+CTRL + O
+
+Press Enter.
+
+Then:
+
+CTRL + X
+PART 7 — INSTALL PACKAGES
+STEP 12
+
+Run:
+
+pip install flask gunicorn
+PART 8 — CREATE requirements.txt
+IMPORTANT
+
+DO NOT USE:
+
+pip freeze > requirements.txt
+
+in Cloud Shell.
+
+It creates huge broken dependency list.
+
+STEP 13
+
+Create file manually:
+
+nano requirements.txt
+STEP 14
+
+Paste ONLY:
+
+Flask
+gunicorn
+STEP 15 — SAVE
+
+Press:
+
+CTRL + O
+
+Press Enter.
+
+Then:
+
+CTRL + X
+PART 9 — CREATE app.yaml
+STEP 16
+
+Run:
+
+nano app.yaml
+STEP 17
+
+Paste:
+
+runtime: python311
+
+entrypoint: gunicorn -b :$PORT main:app
+What this means
+runtime: python311
+
+Use Python 3.11.
+
+gunicorn
+
+Production server.
+
+main:app
+
+Means:
+
+main.py → app variable
+STEP 18 — SAVE FILE
+
+Press:
+
+CTRL + O
+
+Press Enter.
+
+Then:
+
+CTRL + X
+PART 10 — CREATE APP ENGINE APP
+STEP 19
+
+Run:
+
+gcloud app create
+STEP 20
+
+Choose region.
+
+Recommended:
+
+asia-south1
+
+(Mumbai)
+
+PART 11 — FIX IAM PERMISSIONS
+IMPORTANT
+
+Sometimes fresh projects fail deployment because of permissions.
+
+STEP 21
+
+Open:
+
+IAM & Admin → Service Accounts
+STEP 22
+
+Find:
+
+YOUR_PROJECT_ID@appspot.gserviceaccount.com
+
+Example:
+
+my-flask-webapp@appspot.gserviceaccount.com
+STEP 23
+
+Open it.
+
+Go to:
+
+Permissions
+
+OR:
+
+Manage Access
+STEP 24
+
+Add these roles:
+
+Role 1
+Storage Admin
+Role 2
+Cloud Build Editor
+Role 3
+App Engine Deployer
+STEP 25
+
+Click:
+
+SAVE
+STEP 26
+
+Wait:
+
+2 minutes.
+
+Permissions need time to apply.
+
+PART 12 — DEPLOY APP
+STEP 27
+
+Run:
+
+gcloud app deploy
+STEP 28
+
+When asked:
+
+Do you want to continue (Y/n)?
+
+Type:
+
+Y
+PART 13 — OPEN WEBSITE
+STEP 29
+
+Run:
+
+gcloud app browse
+
+OR manually open:
+
+https://YOUR_PROJECT_ID.el.r.appspot.com
+FINAL RESULT
+
+Browser shows:
+
+Hello from Harshada!
+FINAL WORKING FILES
+main.py
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return "<h1>Hello from Harshada!</h1>"
+requirements.txt
+Flask
+gunicorn
+app.yaml
+runtime: python311
+
+entrypoint: gunicorn -b :$PORT main:app
+
+
+
+Your safest sequence is:
+
+Create/select project
+Enable APIs
+Open Cloud Shell
+Create Flask files
+Install Flask + Gunicorn
+Create minimal requirements.txt manually
+Create app.yaml
+Run gcloud app create
+Fix IAM roles only if deployment fails
+Run gcloud app deploy
+Open app URL
+
+The MOST important things you learned today that will save you tomorrow are:
+
+Don’t use a huge pip freeze > requirements.txt in Cloud Shell.
+
+Keep requirements.txt minimal:
+
+Flask
+gunicorn
+main:app means:
+main.py
+variable app
+App Engine expects a web server, not just print("Hello").
+Permission/service-account issues are common in fresh projects.
+
+For tomorrow, your deployment will probably be smoother because:
+
+you already understand the flow,
+you know where errors usually happen,
+your billing/APIs are already familiar.
+
+One recommendation:
+Before lab, keep these ready in a text file so you can quickly copy-paste:
+
+main.py
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return "<h1>Hello from Harshada!</h1>"
+requirements.txt
+Flask
+gunicorn
+app.yaml
+runtime: python311
+
+entrypoint: gunicorn -b :$PORT main:app
+Main Commands
+mkdir hello-app
+
+cd hello-app
+
+nano main.py
+
+pip install flask gunicorn
+
+nano requirements.txt
+
+nano app.yaml
+
+gcloud app create
+
+gcloud app deploy
+
+gcloud app browse
+
+If the professor asks conceptual questions, the strongest short answers are:
+
+Flask → lightweight Python web framework
+Gunicorn → production web server for Flask apps
+App Engine → PaaS for deploying/scaling apps
+app.yaml → deployment/runtime configuration
+requirements.txt → Python dependencies list

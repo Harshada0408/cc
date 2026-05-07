@@ -1,0 +1,624 @@
+Unit I — Introduction to Cloud Computing Viva Questions & Answers
+1. What is Cloud Computing?
+Short Answer
+
+Cloud computing is the delivery of computing services like servers, storage, databases, networking, and software over the internet on-demand.
+
+Detailed Answer
+
+Instead of owning physical hardware, users rent resources from cloud providers like:
+
+Google Cloud Platform
+Amazon Web Services
+Microsoft Azure
+
+These resources can be scaled up/down dynamically.
+
+Example
+
+Instead of storing files on your laptop:
+
+Use Google Drive
+Use Dropbox
+
+Instead of buying servers:
+
+Deploy app on Google App Engine or AWS EC2.
+2. Why is Cloud Computing Important?
+Answer
+
+Cloud computing is important because it provides:
+
+Scalability
+Cost reduction
+Global accessibility
+Faster deployment
+High availability
+Disaster recovery
+Resource sharing
+Real-Life Example
+
+Netflix uses cloud infrastructure to stream videos globally without maintaining physical servers everywhere.
+
+Deep Viva Question
+Why did industries shift from traditional computing to cloud computing?
+Answer
+
+Traditional systems had:
+
+High hardware cost
+Maintenance burden
+Limited scalability
+Downtime risks
+
+Cloud solves these using:
+
+Pay-as-you-go pricing
+Virtualization
+Automated scaling
+Managed services
+3. Characteristics of Cloud Computing
+Main Characteristics
+a) On-Demand Self Service
+
+User can provision resources automatically.
+
+Example
+
+Creating a VM in AWS EC2 without human interaction.
+
+b) Broad Network Access
+
+Services are available over internet using:
+
+Mobile
+Laptop
+Tablet
+Example
+
+Accessing Gmail anywhere.
+
+c) Resource Pooling
+
+Multiple users share same infrastructure securely.
+
+Example
+
+Many users use same AWS datacenter.
+
+d) Rapid Elasticity
+
+Resources scale automatically.
+
+Example
+
+E-commerce website scaling during sale.
+
+e) Measured Service
+
+Users pay only for usage.
+
+Example
+
+Paying only for storage used in Google Cloud Storage.
+
+Deep Question
+Explain elasticity vs scalability.
+Answer
+Elasticity	Scalability
+Automatic dynamic resource adjustment	Increasing capacity manually or automatically
+Short-term changes	Long-term growth
+Example: sudden traffic spike	Example: company growth
+4. Pros of Cloud Computing
+Advantages
+1. Cost Efficient
+
+No need to buy expensive hardware.
+
+2. Scalability
+
+Resources increase/decrease instantly.
+
+3. Accessibility
+
+Access from anywhere.
+
+4. Backup & Recovery
+
+Cloud providers offer disaster recovery.
+
+5. High Availability
+
+Services run continuously.
+
+6. Automatic Updates
+
+Cloud provider handles maintenance.
+
+5. Cons of Cloud Computing
+Disadvantages
+1. Internet Dependency
+
+No internet → No cloud access.
+
+2. Security Concerns
+
+Data stored on third-party servers.
+
+3. Downtime
+
+Cloud provider outages affect users.
+
+4. Vendor Lock-In
+
+Difficult to switch providers.
+
+5. Limited Control
+
+Infrastructure managed by provider.
+
+Deep Question
+What is Vendor Lock-In?
+Answer
+
+When applications become dependent on a particular cloud provider’s tools/services, making migration difficult.
+
+Example
+
+Using AWS Lambda-specific architecture may complicate migration to GCP.
+
+6. Migrating into the Cloud
+Definition
+
+Moving applications, data, and services from local systems to cloud infrastructure.
+
+Why Companies Migrate?
+Reduce cost
+Improve scalability
+Increase flexibility
+Better disaster recovery
+Remote accessibility
+Migration Types
+Type	Meaning
+Rehosting	Lift and shift
+Refactoring	Modify app for cloud
+Rebuilding	Build new cloud-native app
+Replacing	Replace with SaaS
+Example
+
+Traditional college ERP system moved from local server to cloud-hosted web application.
+
+7. Seven-Step Model of Cloud Migration
+
+Very important viva topic.
+
+Step 1 — Conduct Cloud Migration Assessment
+
+Analyze:
+
+Current infrastructure
+Costs
+Risks
+Step 2 — Isolate Dependencies
+
+Find application dependencies.
+
+Example
+
+Database dependencies.
+
+Step 3 — Map Applications
+
+Determine which apps move first.
+
+Step 4 — Re-architect if Needed
+
+Modify applications for cloud compatibility.
+
+Step 5 — Test Migration
+
+Check:
+
+Performance
+Security
+Compatibility
+Step 6 — Migrate Data & Applications
+
+Move actual systems.
+
+Step 7 — Monitor & Optimize
+
+Track:
+
+Costs
+Usage
+Security
+Performance
+Deep Viva Question
+Why is testing important before migration?
+Answer
+
+Because migration can cause:
+
+Data loss
+Downtime
+Compatibility issues
+Security vulnerabilities
+
+Testing minimizes production failure.
+
+8. Trends in Computing
+a) Distributed Computing
+
+Multiple systems work together.
+
+Example
+
+Google Search uses distributed systems.
+
+b) Parallel Computing
+
+Many processors execute tasks simultaneously.
+
+Example
+
+AI training.
+
+c) Grid Computing
+
+Resources from multiple locations solve problems collectively.
+
+Example
+
+Scientific research.
+
+d) Utility Computing
+
+Computing resources sold like electricity.
+
+Example
+
+AWS billing model.
+
+e) Edge Computing
+
+Processing near data source.
+
+Example
+
+Self-driving cars.
+
+f) Serverless Computing
+
+Developer focuses only on code.
+
+Example
+
+AWS Lambda, Google Cloud Functions.
+
+Deep Question
+Difference between Grid and Cloud Computing?
+Grid Computing	Cloud Computing
+Focus on computation	Focus on services
+Less virtualization	Heavy virtualization
+Often academic/scientific	Commercial + enterprise
+Shared resources	On-demand resources
+9. Cloud Service Models
+
+VERY IMPORTANT.
+
+a) IaaS — Infrastructure as a Service
+
+Provides:
+
+Virtual machines
+Storage
+Networking
+
+User manages:
+
+OS
+Applications
+
+Provider manages:
+
+Hardware
+Examples
+AWS EC2
+Google Compute Engine
+Deep Question
+Why is IaaS flexible?
+
+Because users control:
+
+Operating system
+Storage
+Runtime environment
+b) PaaS — Platform as a Service
+
+Provides:
+
+Runtime environment
+Development tools
+Deployment platform
+
+Developer focuses only on application.
+
+Examples
+Google App Engine
+Heroku
+Deep Question
+Why is Google App Engine called PaaS?
+
+Because:
+
+Developer uploads code
+Google manages:
+servers
+scaling
+runtime
+deployment
+c) SaaS — Software as a Service
+
+Complete software delivered through browser.
+
+Examples
+Gmail
+Salesforce
+Google Docs
+Deep Question
+Difference between SaaS and Traditional Software?
+Traditional Software	SaaS
+Installed locally	Accessed online
+Manual updates	Automatic updates
+One-time cost	Subscription
+Device dependent	Accessible anywhere
+d) Storage as a Service
+
+Cloud-based storage solutions.
+
+Examples
+Google Drive
+AWS S3
+Deep Viva Table
+Service Model	User Controls	Provider Controls
+IaaS	OS + Apps	Hardware
+PaaS	Applications	Runtime + OS + Hardware
+SaaS	Only usage	Everything
+10. Cloud Computing Logical Architecture
+Components
+Frontend
+Backend
+Network
+Cloud storage
+Management layer
+Security layer
+Frontend
+
+User side:
+
+Browser
+Mobile app
+Backend
+
+Cloud provider side:
+
+Servers
+Databases
+Virtualization
+Deep Question
+What connects frontend and backend?
+
+Internet/network APIs.
+
+11. Holistic Cloud Computing Reference Model
+Definition
+
+A complete framework describing interaction between:
+
+Infrastructure
+Platform
+Services
+Security
+Management
+
+It ensures:
+
+Standardization
+Interoperability
+Efficient management
+Deep Question
+Why do we need a reference model?
+
+To:
+
+Avoid confusion
+Standardize architecture
+Improve integration
+12. Cloud System Architecture
+Main Components
+Client Infrastructure
+Application
+Service
+Runtime Cloud
+Storage
+Infrastructure
+Management
+Security
+Important Deep Question
+What role does virtualization play in cloud architecture?
+Answer
+
+Virtualization creates virtual versions of:
+
+Servers
+Storage
+Networks
+
+Benefits:
+
+Better resource utilization
+Isolation
+Scalability
+Cost reduction
+13. Cloud Deployment Models
+
+VERY IMPORTANT.
+
+a) Public Cloud
+
+Owned by third-party provider.
+
+Examples
+
+AWS, GCP.
+
+Advantages
+Cheap
+Scalable
+Disadvantages
+Less control
+b) Private Cloud
+
+Dedicated to one organization.
+
+Advantages
+More security
+Disadvantages
+Expensive
+c) Hybrid Cloud
+
+Combination of public + private cloud.
+
+Example
+
+Sensitive banking data in private cloud, website in public cloud.
+
+d) Community Cloud
+
+Shared by organizations with common goals.
+
+Example
+
+Hospitals sharing healthcare infrastructure.
+
+Deep Viva Question
+Why do banks prefer hybrid cloud?
+
+Because:
+
+Sensitive data requires high security
+Public cloud reduces operational cost
+Hybrid gives balance of security + scalability
+MOST IMPORTANT COMPARISON TABLE
+Feature	Public	Private	Hybrid
+Cost	Low	High	Medium
+Security	Medium	High	High
+Scalability	Very High	Limited	High
+Ownership	Provider	Organization	Both
+External-Level Questions
+1. What happens internally when you deploy an app on cloud?
+Answer
+Code uploaded
+Containers/VMs created
+Load balancing configured
+Storage allocated
+DNS/networking configured
+Auto-scaling policies applied
+2. Explain virtualization in simple terms.
+Answer
+
+One physical machine behaves like multiple virtual machines using hypervisors.
+
+Example
+
+One server hosting:
+
+Linux VM
+Windows VM
+Database VM
+3. What is Hypervisor?
+
+Software that creates/manages VMs.
+
+Types
+Type	Example
+Type 1	VMware ESXi
+Type 2	VirtualBox
+4. Difference between Cloud Computing and Distributed Computing?
+Cloud Computing	Distributed Computing
+Service-oriented	Computation-oriented
+Internet-based	Multiple nodes working together
+Pay-as-you-go	Focus on task division
+5. Why is cloud scalable?
+
+Because resources are virtualized and dynamically allocated from large data centers.
+
+6. Why is cloud called utility computing?
+
+Because users consume computing resources like electricity and pay according to usage.
+
+Common Viva Trap Questions
+Q. Is virtualization mandatory for cloud?
+Answer
+
+Mostly yes, because it enables resource sharing and scalability, but some modern cloud-native systems use containers directly.
+
+Q. Is every distributed system a cloud?
+Answer
+
+No.
+
+Cloud uses distributed systems, but distributed systems alone are not necessarily cloud platforms.
+
+Q. Can cloud work without internet?
+Answer
+
+Generally no for public cloud access, but private/internal cloud systems may work within local networks.
+
+Super Important Real-World Examples
+Service	Cloud Model
+Gmail	SaaS
+Google App Engine	PaaS
+AWS EC2	IaaS
+Google Drive	Storage as a Service
+Last-Minute Rapid Fire
+What is cloud computing?
+
+Delivery of computing services over internet.
+
+What is SaaS?
+
+Software delivered online.
+
+What is PaaS?
+
+Platform for app development/deployment.
+
+What is IaaS?
+
+Virtual infrastructure service.
+
+What is elasticity?
+
+Automatic scaling of resources.
+
+What is virtualization?
+
+Creating virtual resources from physical hardware.
+
+What is public cloud?
+
+Cloud services available publicly over internet.
+
+What is hybrid cloud?
+
+Combination of public and private cloud.
+
+What is vendor lock-in?
+
+Dependency on one cloud provider.
+
+What is migration?
+
+Moving systems/data to cloud.

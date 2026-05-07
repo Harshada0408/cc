@@ -1,0 +1,623 @@
+Unit VI — Advanced Techniques in Cloud Computing Viva Questions & Answers
+
+This unit is more modern and application-based.
+Externals usually ask:
+
+Docker vs VM
+Kubernetes
+Edge computing
+IoT + Cloud
+DevOps
+Mobile cloud
+Future trends
+
+This unit becomes EASY if you understand the real-life examples.
+
+1. Future Trends in Cloud Computing
+
+VERY COMMON STARTING QUESTION.
+
+Definition
+
+Future trends are new technologies and improvements shaping the future of cloud computing.
+
+Main Trends
+AI + Cloud
+Edge Computing
+Serverless Computing
+IoT Integration
+Green/Energy-aware cloud
+Containerization
+Quantum cloud computing
+Hybrid & Multi-cloud
+Deep Question
+Why is cloud continuously evolving?
+
+Because:
+
+data is increasing rapidly
+AI workloads need more power
+IoT devices generate massive data
+businesses need faster scalable systems
+2. Mobile Cloud Computing
+
+VERY IMPORTANT.
+
+Definition
+
+Mobile Cloud Computing (MCC) combines:
+
+mobile devices
+cloud computing
+internet
+
+to provide powerful services on smartphones/tablets.
+
+Simple Explanation
+
+Heavy processing/storage happens in cloud instead of phone.
+
+Example
+
+Google Photos storing images in cloud.
+
+Benefits
+Less mobile storage usage
+Better battery efficiency
+High processing power
+Anywhere access
+Disadvantages
+Internet dependency
+Latency
+Privacy concerns
+Deep Viva Question
+Why is cloud useful for mobile devices?
+
+Because mobiles have limited:
+
+CPU
+RAM
+battery
+storage
+
+Cloud provides additional resources remotely.
+
+3. What is Comet Cloud?
+
+Rare but important theoretical question.
+
+Definition
+
+Comet Cloud is an autonomic cloud computing framework that dynamically manages resources and workloads.
+
+Main Features
+Automatic scaling
+Workflow management
+Dynamic resource allocation
+Distributed execution
+Simple Explanation
+
+Comet Cloud automatically decides:
+
+where tasks should run
+how resources should scale
+
+without much human intervention.
+
+Deep Question
+Why is Comet Cloud called autonomic computing?
+
+Because it can:
+
+self-manage
+self-scale
+self-optimize
+
+similar to human nervous system automation.
+
+4. Multimedia Cloud
+
+VERY IMPORTANT APPLICATION QUESTION.
+
+Definition
+
+Using cloud computing for:
+
+video streaming
+audio processing
+media storage
+multimedia delivery
+Examples
+Netflix
+YouTube
+Spotify
+Why Cloud Needed?
+
+Because multimedia requires:
+
+huge storage
+high bandwidth
+distributed delivery
+Deep Question
+Why do video streaming platforms depend heavily on cloud?
+
+Because millions of users access videos simultaneously globally.
+
+5. IPTV (Internet Protocol Television)
+
+VERY IMPORTANT.
+
+Definition
+
+TV services delivered using internet protocols instead of traditional cable/satellite.
+
+Examples
+JioTV
+Airtel Xstream
+YouTube TV
+How It Works
+
+Video → Cloud Servers → Internet → User Device
+
+Deep Question
+Difference between IPTV and traditional TV?
+IPTV	Traditional TV
+Internet-based	Cable/Satellite
+On-demand content	Scheduled broadcasting
+Interactive	Less interactive
+6. Energy-Aware Cloud Computing
+
+VERY IMPORTANT MODERN TOPIC.
+
+Definition
+
+Techniques to reduce power consumption in cloud datacenters.
+
+Why Needed?
+
+Datacenters consume enormous electricity.
+
+Methods
+Efficient cooling
+VM consolidation
+Dynamic power management
+Renewable energy
+Deep Question
+Why is energy efficiency important in cloud?
+
+Because large datacenters:
+
+generate heat
+consume huge electricity
+increase operational cost
+Real Example
+
+Google uses AI for efficient datacenter cooling.
+
+7. Jungle Computing
+
+IMPORTANT CONCEPTUAL QUESTION.
+
+Definition
+
+Combining multiple distributed computing environments together:
+
+clusters
+grids
+clouds
+supercomputers
+Goal
+
+Solve very large computational problems.
+
+Deep Question
+Why is it called jungle computing?
+
+Because many heterogeneous systems work together like a complex jungle ecosystem.
+
+8. Distributed Cloud Computing vs Edge Computing
+
+EXTREMELY IMPORTANT COMPARISON.
+
+Distributed Cloud Computing
+
+Cloud services distributed across multiple locations but centrally managed.
+
+Edge Computing
+
+Processing data near the data source/device.
+
+Example
+
+Self-driving car processing data locally = Edge Computing.
+
+Difference Table
+Distributed Cloud	Edge Computing
+Central cloud management	Processing near device
+Higher latency possible	Very low latency
+Datacenter focused	Device/local node focused
+Deep Viva Question
+Why is edge computing important for IoT?
+
+Because IoT devices require:
+
+real-time responses
+low latency
+reduced bandwidth usage
+9. Containers
+
+EXTREMELY IMPORTANT.
+
+Definition
+
+Containers package:
+
+application
+dependencies
+libraries
+
+together so app runs consistently everywhere.
+
+Simple Explanation
+
+Container is lightweight isolated environment.
+
+Example
+
+Docker container running Python application.
+
+Deep Question
+Difference between Container and Virtual Machine?
+
+VERY FAVORITE QUESTION.
+
+Container	VM
+Lightweight	Heavy
+Shares OS kernel	Separate OS
+Faster startup	Slower
+Less resource usage	More resource usage
+10. Docker
+
+VERY IMPORTANT.
+
+Definition
+
+Docker
+ is a containerization platform.
+
+Purpose
+
+Build, ship, and run containers.
+
+Docker Components
+Component	Purpose
+Docker Image	Blueprint/template
+Docker Container	Running instance
+Docker Hub	Image repository
+Real Example
+
+Developer creates app once → runs same everywhere.
+
+Deep Question
+Why is Docker popular?
+
+Because it solves:
+
+dependency issues
+environment inconsistency
+deployment complexity
+Deep Internal Working Question
+What happens when Docker container starts?
+Image loaded
+Isolated processes created
+Shared host kernel used
+Application executed
+11. Kubernetes
+
+EXTREMELY IMPORTANT MODERN QUESTION.
+
+Definition
+
+Kubernetes
+ is a container orchestration platform.
+
+Purpose
+
+Manages multiple containers automatically.
+
+Functions
+Scaling
+Load balancing
+Deployment
+Self-healing
+Monitoring
+Example
+
+Managing thousands of Docker containers in Google datacenters.
+
+Deep Question
+Why do we need Kubernetes if Docker exists?
+
+Docker manages containers individually.
+
+Kubernetes manages containers at large scale.
+
+Docker vs Kubernetes
+Docker	Kubernetes
+Creates containers	Manages container clusters
+Single-container focus	Large-scale orchestration
+12. DevOps
+
+EXTREMELY IMPORTANT.
+
+Definition
+
+DevOps combines:
+
+Development (Dev)
+Operations (Ops)
+
+to improve software delivery.
+
+Goal
+
+Faster and reliable software deployment.
+
+Main Concepts
+Automation
+Continuous Integration (CI)
+Continuous Deployment (CD)
+Monitoring
+Simple Explanation
+
+Developers and operations teams work together continuously.
+
+Deep Question
+Why is DevOps important in cloud?
+
+Because cloud environments change rapidly and need:
+
+fast deployment
+automation
+scalability
+DevOps Lifecycle
+
+Plan → Develop → Test → Deploy → Monitor → Improve
+
+Deep Viva Question
+What is CI/CD?
+CI (Continuous Integration)
+
+Developers continuously merge/test code.
+
+CD (Continuous Deployment)
+
+Code automatically deployed after testing.
+
+Example
+
+GitHub + Jenkins + Docker pipeline.
+
+13. IoT and Cloud Convergence
+
+VERY IMPORTANT.
+
+Definition
+
+Integration of:
+
+IoT devices
+cloud computing
+
+for data storage, processing, and analytics.
+
+Simple Explanation
+
+IoT devices generate data → cloud stores/processes/analyzes it.
+
+Deep Question
+Why does IoT depend heavily on cloud?
+
+Because IoT devices generate massive real-time data needing:
+
+storage
+analytics
+remote access
+14. Cloud and IoT in Smart Homes
+
+VERY COMMON APPLICATION QUESTION.
+
+Examples
+Smart bulbs
+Alexa
+Smart AC
+Smart cameras
+Working
+
+Device → Internet → Cloud → User App
+
+Benefits
+Remote control
+Automation
+Energy efficiency
+Deep Question
+Why is cloud useful in smart homes?
+
+Because cloud enables:
+
+remote access
+AI automation
+centralized control
+15. IoT and Cloud in Automobiles
+
+VERY IMPORTANT MODERN QUESTION.
+
+Examples
+Tesla connected cars
+GPS tracking
+Vehicle diagnostics
+Features
+Real-time monitoring
+Predictive maintenance
+Navigation updates
+Deep Question
+Why is edge computing also important in automobiles?
+
+Because some decisions:
+
+braking
+collision detection
+
+must happen instantly without cloud delay.
+
+16. IoT in Healthcare
+
+VERY IMPORTANT APPLICATION.
+
+Examples
+Smart watches
+Remote patient monitoring
+Glucose sensors
+Heart monitoring systems
+Cloud Role
+Store patient data
+Analyze health trends
+Alert doctors remotely
+Deep Viva Question
+Why is IoT useful in healthcare?
+
+Because it enables:
+
+continuous monitoring
+remote healthcare
+early disease detection
+Real Example
+
+Smartwatch detecting abnormal heartbeat and sending alerts.
+
+MOST IMPORTANT COMPARISONS
+Container vs VM
+Container	VM
+Lightweight	Heavy
+Shared kernel	Separate OS
+Faster	Slower
+Less isolation	Strong isolation
+Cloud vs Edge Computing
+Cloud Computing	Edge Computing
+Centralized processing	Local processing
+Higher latency	Lower latency
+Massive storage	Faster response
+Docker vs Kubernetes
+Docker	Kubernetes
+Container platform	Container manager
+Runs containers	Orchestrates containers
+MOST IMPORTANT REAL EXAMPLES
+Technology	Use
+Docker	Containerization
+Kubernetes	Container orchestration
+Alexa	IoT + Cloud
+Netflix	Multimedia cloud
+Smartwatch	IoT healthcare
+Google Photos	Mobile cloud
+Common Viva Trap Questions
+Q. Is Docker a virtual machine?
+Answer
+
+No.
+
+Docker uses containers.
+
+Q. Does container need separate OS?
+Answer
+
+No.
+
+Containers share host OS kernel.
+
+Q. Is edge computing replacing cloud?
+Answer
+
+No.
+
+They complement each other.
+
+Q. Is Kubernetes a container?
+Answer
+
+No.
+
+It manages containers.
+
+Q. Is IoT possible without cloud?
+Answer
+
+Partially yes, but cloud provides:
+
+scalability
+analytics
+remote access
+External-Level Questions
+1. What is serverless computing?
+
+Running code without managing servers.
+
+Example
+
+AWS Lambda.
+
+2. What is orchestration?
+
+Automated management of multiple systems/services.
+
+3. Why are containers portable?
+
+Because they package all dependencies together.
+
+4. What is microservices architecture?
+
+Application divided into small independent services.
+
+5. Why are containers important in DevOps?
+
+Because they ensure consistent deployment across environments.
+
+Last-Minute Rapid Fire
+What is mobile cloud computing?
+
+Using cloud services through mobile devices.
+
+What is Docker?
+
+Containerization platform.
+
+What is Kubernetes?
+
+Container orchestration platform.
+
+What is DevOps?
+
+Development + Operations collaboration.
+
+What is edge computing?
+
+Processing near data source.
+
+What is IoT?
+
+Internet-connected smart devices.
+
+What is IPTV?
+
+Internet-based television delivery.
+
+What is CI/CD?
+
+Continuous Integration and Continuous Deployment.
+
+What is multimedia cloud?
+
+Cloud for video/audio services.
+
+What is energy-aware cloud?
+
+Energy-efficient cloud infrastructure.

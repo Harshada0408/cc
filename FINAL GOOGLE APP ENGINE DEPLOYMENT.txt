@@ -1,0 +1,146 @@
+FINAL GOOGLE APP ENGINE DEPLOYMENT FLOW
+
+(Use this exact workflow today and tomorrow)
+
+1. CREATE NEW GOOGLE CLOUD PROJECT
+
+Open:
+
+https://console.cloud.google.com
+
+Then:
+
+Click Project Selector
+NEW PROJECT
+Give project name
+CREATE
+Select the project
+2. ENABLE REQUIRED APIS
+
+Go to:
+
+APIs & Services → Library
+
+Enable these 3 APIs:
+
+App Engine Admin API
+Cloud Build API
+Artifact Registry API
+3. OPEN CLOUD SHELL
+
+Click top-right terminal icon:
+
+>_
+
+Wait for terminal to open.
+
+4. CLONE YOUR GITHUB PROJECT
+
+Run:
+
+git clone YOUR_GITHUB_REPO_URL
+
+Example:
+
+git clone https://github.com/Harshada0408/bakery-shop-app.git
+5. ENTER PROJECT FOLDER
+
+Run:
+
+cd bakery-shop-app
+6. VERIFY FILES
+
+Run:
+
+ls
+
+You should see:
+
+app.yaml
+main.py
+requirements.txt
+static
+templates
+7. CREATE APP ENGINE APP
+
+Run:
+
+gcloud app create
+
+Choose:
+
+6
+
+which means:
+
+asia-south1
+
+Wait until it completes.
+
+8. DEPLOY APPLICATION
+
+Run:
+
+gcloud app deploy
+
+When asked:
+
+Do you want to continue (Y/n)?
+
+Type:
+
+Y
+9. IF DEPLOYMENT FAILS WITH PERMISSION ERROR
+
+Go to:
+
+IAM & Admin → Service Accounts
+
+Find:
+
+YOUR_PROJECT_ID@appspot.gserviceaccount.com
+
+Open it.
+
+Add these roles:
+
+Storage Admin
+Cloud Build Editor
+App Engine Deployer
+
+Save.
+
+Wait 1–2 minutes.
+
+Then run again:
+
+gcloud app deploy
+10. OPEN LIVE WEBSITE
+
+Run:
+
+gcloud app browse
+
+OR open:
+
+https://YOUR_PROJECT_ID.el.r.appspot.com
+IMPORTANT PROJECT FILES
+app.yaml
+runtime: python311
+
+entrypoint: gunicorn -b :$PORT main:app
+requirements.txt
+Flask
+gunicorn
+WHAT TO SAY IN PRACTICAL/VIVA
+
+You can explain:
+
+Flask backend handles routing
+HTML templates are inside templates folder
+CSS files are inside static folder
+GitHub stores source code
+Cloud Shell clones repository
+App Engine deploys the application
+Gunicorn acts as production web server
+app.yaml configures deployment runtime

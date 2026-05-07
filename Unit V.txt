@@ -1,0 +1,660 @@
+Unit V — Security in Cloud Computing Viva Questions & Answers
+
+This is one of the MOST IMPORTANT and favorite viva units because externals ask:
+
+cloud security risks
+CIA triad
+authentication vs authorization
+data privacy
+encryption
+cloud attacks
+secure software testing
+
+This unit is highly theoretical + practical.
+
+1. What is Cloud Security?
+
+VERY IMPORTANT FIRST QUESTION.
+
+Definition
+
+Cloud security refers to technologies, policies, controls, and practices used to protect:
+
+cloud infrastructure
+applications
+data
+services
+
+from:
+
+unauthorized access
+attacks
+data loss
+Simple Explanation
+
+Cloud security ensures cloud systems remain:
+
+safe
+private
+available
+Deep Question
+Why is cloud security more challenging than traditional security?
+
+Because cloud environments are:
+
+internet-based
+distributed
+multi-tenant
+dynamically scalable
+2. Risks in Cloud Computing
+
+VERY IMPORTANT.
+
+Definition
+
+Risks are potential threats that may:
+
+damage systems
+expose data
+interrupt services
+Major Risks
+a) Data Breach
+
+Unauthorized access to sensitive data.
+
+Example
+
+Hackers stealing customer information.
+
+b) Data Loss
+
+Permanent loss of cloud data.
+
+Causes
+accidental deletion
+hardware failure
+cyberattacks
+c) Account Hijacking
+
+Attacker gains control of cloud account.
+
+d) Insecure APIs
+
+Weak cloud APIs become attack points.
+
+e) Insider Threats
+
+Employees misuse privileges.
+
+f) Denial of Service (DoS)
+
+Overloading services to make them unavailable.
+
+Deep Viva Question
+Why are APIs major security risks in cloud?
+
+Because cloud services communicate through APIs.
+Weak authentication or coding vulnerabilities can expose systems.
+
+3. Risk Management
+
+VERY IMPORTANT.
+
+Definition
+
+Process of:
+
+identifying
+analyzing
+controlling
+reducing risks
+Steps in Risk Management
+Identify Risks
+Analyze Risks
+Evaluate Impact
+Apply Controls
+Monitor Continuously
+Example
+
+Using:
+
+firewalls
+encryption
+backups
+
+to reduce security risks.
+
+Deep Question
+Why is continuous monitoring important in cloud security?
+
+Because cloud environments change dynamically.
+
+New:
+
+VMs
+users
+services
+
+may introduce vulnerabilities.
+
+4. Enterprise-Wide Risk Management (ERM)
+Definition
+
+Organization-wide strategy for managing all business and IT risks together.
+
+Goal
+
+Protect:
+
+data
+infrastructure
+reputation
+finances
+Deep Question
+Why is ERM important in cloud adoption?
+
+Because cloud risks affect:
+
+business operations
+legal compliance
+customer trust
+5. Types of Risks in Cloud Computing
+
+VERY IMPORTANT LIST QUESTION.
+
+Types
+Risk Type	Description
+Security Risk	Hacking/data theft
+Compliance Risk	Legal violations
+Operational Risk	Service downtime
+Financial Risk	Unexpected costs
+Vendor Lock-In	Dependency on provider
+Privacy Risk	Unauthorized data exposure
+Deep Question
+What is compliance risk?
+
+Risk of violating regulations like:
+
+GDPR
+HIPAA
+data protection laws
+6. Data Security in Cloud
+
+EXTREMELY IMPORTANT.
+
+Definition
+
+Protecting cloud data from:
+
+unauthorized access
+modification
+destruction
+Main Techniques
+Encryption
+Access control
+Authentication
+Backups
+Monitoring
+Deep Question
+Why is data security critical in cloud?
+
+Because data is stored:
+
+remotely
+across multiple servers
+on shared infrastructure
+7. Security Issues in Cloud
+
+VERY IMPORTANT.
+
+Common Issues
+a) Multi-Tenancy
+
+Multiple users share same infrastructure.
+
+Risk:
+one tenant may affect another.
+
+b) Data Leakage
+
+Sensitive information exposed accidentally.
+
+c) Weak Authentication
+
+Poor passwords or login systems.
+
+d) Virtualization Attacks
+
+Attacks on hypervisors or VMs.
+
+e) Misconfiguration
+
+Incorrect security settings.
+
+Deep Viva Question
+Why is misconfiguration a major cloud problem?
+
+Because many breaches occur due to:
+
+public storage buckets
+weak permissions
+exposed databases
+
+rather than advanced hacking.
+
+8. Challenges in Cloud Security
+
+VERY IMPORTANT.
+
+Main Challenges
+Data privacy
+Regulatory compliance
+Shared responsibility
+Dynamic environments
+Insider threats
+Secure migration
+Deep Question
+What is shared responsibility model?
+
+Cloud provider secures infrastructure,
+customer secures:
+
+applications
+passwords
+access permissions
+data configurations
+Example
+
+In AWS:
+
+AWS secures datacenter
+customer secures EC2 configurations
+9. Advantages of Cloud Security
+Advantages
+Centralized monitoring
+Automated backups
+Disaster recovery
+Advanced encryption
+Better scalability
+Deep Question
+Why can cloud security sometimes be stronger than local security?
+
+Because cloud providers invest heavily in:
+
+cybersecurity experts
+advanced monitoring
+physical security
+global threat intelligence
+10. Disadvantages of Cloud Security
+Disadvantages
+Internet dependency
+Third-party trust
+Data privacy concerns
+Vendor dependency
+Shared infrastructure risks
+11. Cloud Digital Persona
+
+VERY IMPORTANT CONCEPTUAL QUESTION.
+
+Definition
+
+Digital identity of a cloud user containing:
+
+credentials
+access rights
+usage patterns
+profile information
+Example
+
+Google account identity accessing cloud services.
+
+Deep Question
+Why is digital persona important in cloud security?
+
+Because access control depends on user identity verification.
+
+12. Content Level Security
+Definition
+
+Security applied directly to data/content itself.
+
+Methods
+Encryption
+Digital signatures
+DRM (Digital Rights Management)
+Example
+
+Encrypted PDF stored in cloud.
+
+Deep Question
+Difference between network security and content security?
+Network Security	Content Security
+Protects transmission	Protects actual data
+Firewalls, IDS	Encryption, DRM
+13. Cloud Security Services
+
+VERY IMPORTANT.
+
+Main Services
+Authentication
+Authorization
+Encryption
+Auditing
+Monitoring
+Backup & Recovery
+Deep Question
+What is auditing in cloud security?
+
+Tracking:
+
+user activity
+access logs
+modifications
+
+for security analysis.
+
+14. CIA Triad
+
+EXTREMELY IMPORTANT. ALWAYS ASKED.
+
+a) Confidentiality
+
+Protecting data from unauthorized access.
+
+Methods
+Encryption
+Authentication
+Example
+
+Bank account passwords hidden from others.
+
+b) Integrity
+
+Ensuring data is not modified improperly.
+
+Methods
+Hashing
+Digital signatures
+Example
+
+Detecting tampered files.
+
+c) Availability
+
+Ensuring systems/services remain accessible.
+
+Methods
+Backups
+Redundancy
+Load balancing
+Example
+
+Cloud services accessible 24/7.
+
+Deep Viva Question
+Which component of CIA is affected during DoS attack?
+
+Availability.
+
+VERY IMPORTANT TABLE
+CIA Component	Goal	Example
+Confidentiality	Prevent unauthorized access	Encryption
+Integrity	Prevent unauthorized modification	Hashing
+Availability	Ensure access	Backups
+15. Authentication vs Authorization
+
+EXTREMELY IMPORTANT.
+
+Authentication
+
+Verifying identity.
+
+Example
+
+Username + password.
+
+Authorization
+
+Determining permissions.
+
+Example
+
+Admin can delete files.
+
+Deep Viva Question
+Which comes first — authentication or authorization?
+
+Authentication first.
+
+System must know who user is before assigning permissions.
+
+16. Security Authorization Challenges in Cloud
+
+VERY IMPORTANT.
+
+Challenges
+Multi-user access
+Dynamic permissions
+Cross-platform access
+Identity federation
+Insider threats
+Deep Question
+What is identity federation?
+
+Using one identity across multiple systems.
+
+Example
+
+Login with Google.
+
+17. Secure Cloud Software Requirements
+
+VERY IMPORTANT.
+
+Requirements
+Secure authentication
+Encryption
+Input validation
+Secure APIs
+Logging
+Error handling
+Access control
+Deep Question
+Why is input validation important?
+
+To prevent:
+
+SQL injection
+command injection
+malicious inputs
+18. Secure Cloud Software Testing
+
+VERY IMPORTANT PRACTICAL QUESTION.
+
+Definition
+
+Testing cloud applications for security vulnerabilities.
+
+Types of Testing
+a) Vulnerability Testing
+
+Finding weaknesses.
+
+b) Penetration Testing
+
+Simulated cyberattacks.
+
+c) Security Auditing
+
+Reviewing logs/configurations.
+
+d) Compliance Testing
+
+Checking legal standards.
+
+Deep Viva Question
+Difference between vulnerability assessment and penetration testing?
+Vulnerability Assessment	Penetration Testing
+Finds weaknesses	Exploits weaknesses
+Detection-focused	Attack simulation
+19. Encryption in Cloud Security
+
+VERY IMPORTANT.
+
+Definition
+
+Converting readable data into unreadable form.
+
+Types
+Type	Example
+Symmetric Encryption	AES
+Asymmetric Encryption	RSA
+Deep Question
+Why is encryption important in cloud?
+
+Because data travels through internet and shared infrastructure.
+
+20. Firewalls in Cloud
+Definition
+
+Security systems controlling incoming/outgoing traffic.
+
+Cloud Example
+
+AWS Security Groups.
+
+Deep Question
+Difference between firewall and IDS?
+Firewall	IDS
+Blocks traffic	Detects suspicious activity
+21. Multi-Factor Authentication (MFA)
+
+VERY COMMON MODERN QUESTION.
+
+Definition
+
+Using multiple verification methods.
+
+Example
+
+Password + OTP.
+
+Advantages
+Stronger security
+Reduces account hijacking
+22. Virtualization Security
+
+Since previous unit linked.
+
+Risks
+VM escape
+Hypervisor attacks
+Shared memory vulnerabilities
+Deep Question
+Why is hypervisor security critical?
+
+Because compromise affects multiple VMs simultaneously.
+
+MOST IMPORTANT REAL EXAMPLES
+Technology	Purpose
+AES	Encryption
+AWS IAM	Identity & Access Management
+MFA	Strong authentication
+HTTPS	Secure communication
+Firewall	Traffic filtering
+Common Viva Trap Questions
+Q. Is cloud always insecure?
+Answer
+
+No.
+
+Cloud can be very secure if configured properly.
+
+Q. Is encryption enough for cloud security?
+Answer
+
+No.
+
+Need:
+
+authentication
+authorization
+monitoring
+backups
+access control
+
+also.
+
+Q. Can cloud provider fully secure customer data?
+Answer
+
+No.
+
+Security follows shared responsibility model.
+
+Q. What is stronger — password or MFA?
+Answer
+
+MFA.
+
+External-Level Questions
+1. What is zero trust security?
+
+Never trust automatically; continuously verify users/devices.
+
+2. What is least privilege principle?
+
+Users get minimum required permissions only.
+
+3. What is hashing?
+
+Converting data into fixed-size value for integrity checking.
+
+4. Difference between encryption and hashing?
+Encryption	Hashing
+Reversible	One-way
+Confidentiality	Integrity
+5. What is ransomware?
+
+Malware encrypting victim data and demanding payment.
+
+Last-Minute Rapid Fire
+What is cloud security?
+
+Protecting cloud systems and data.
+
+What is risk management?
+
+Identifying and reducing risks.
+
+What is confidentiality?
+
+Preventing unauthorized access.
+
+What is integrity?
+
+Ensuring data correctness.
+
+What is availability?
+
+Ensuring system access.
+
+What is authentication?
+
+Identity verification.
+
+What is authorization?
+
+Permission control.
+
+What is MFA?
+
+Multiple verification methods.
+
+What is encryption?
+
+Converting data into unreadable form.
+
+What is penetration testing?
+
+Simulated cyberattack testing.
